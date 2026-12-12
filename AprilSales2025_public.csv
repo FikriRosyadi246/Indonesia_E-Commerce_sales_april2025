@@ -1,0 +1,1042 @@
+order_id,product_category,Status Pesanan,Alasan Pembatalan,Opsi Pengiriman,Waktu Pesanan Dibuat,Metode Pembayaran,Jumlah,Returned quantity,Total Diskon,Total Berat,Ongkos Kirim Dibayar oleh Pembeli,Estimasi Potongan Biaya Pengiriman,Total Pembayaran,Perkiraan Ongkos Kirim,Kota/Kabupaten,Provinsi
+ORD_0000493,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 13:23,Saldo ShopeePay,1,0,0,1000 gr,0,0,0,28,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000493,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 13:23,Saldo ShopeePay,1,0,0,1000 gr,0,0,0,28,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000494,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 14:57,SeaBank Bayar Instan,1,0,0,6150 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,2,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000495,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-02 15:48,SeaBank Bayar Instan,1,0,0,6450 gr,0,0,0,20,KOTA TANGERANG,BANTEN
+ORD_0000496,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 11:30,SPayLater,1,0,0,3000 gr,0,0,0,107,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000497,Gantungan Baju / Hanger,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 13:09,SPayLater,2,0,0,690 gr,0,0,0,28,KOTA TANGERANG,BANTEN
+ORD_0000497,Aksesoris Pintu,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 13:09,SPayLater,1,0,0,690 gr,0,0,0,28,KOTA TANGERANG,BANTEN
+ORD_0000497,Aksesoris Pintu,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 13:09,SPayLater,1,0,0,690 gr,0,0,0,28,KOTA TANGERANG,BANTEN
+ORD_0000498,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 17:05,Saldo ShopeePay,1,0,0,1250 gr,0,0,0,48,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000498,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 17:05,Saldo ShopeePay,1,0,0,1250 gr,0,0,0,48,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000499,Saringan / Strainer,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 20:27,Saldo ShopeePay,1,0,0,950 gr,0,0,0,25,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000499,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-03 20:27,Saldo ShopeePay,1,0,0,950 gr,0,0,0,25,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000500,Other,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GrabExpress Instant (Versi Lama),2025-04-03 23:48,Online Payment,1,0,0,3000 gr,0,0,0,20.5,KOTA TANGERANG,BANTEN
+ORD_0000501,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-04 15:23,COD (Bayar di Tempat),1,0,0,650 gr,0,14,27.000,14,KAB. BANDUNG,JAWA BARAT
+ORD_0000502,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 15:30,Saldo ShopeePay,1,0,0,500 gr,0,8,19.400,8,KAB. BEKASI,JAWA BARAT
+ORD_0000503,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 16:44,Saldo ShopeePay,2,0,0,4800 gr,20,20,66.900,40,KOTA BOGOR,JAWA BARAT
+ORD_0000504,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 17:26,SPayLater,1,0,0,80 gr,0,8,6.050,8,KAB. BEKASI,JAWA BARAT
+ORD_0000505,Teko / Jug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 17:27,COD (Bayar di Tempat),1,0,0,750 gr,0,9,202.448,9,KOTA SUKABUMI,JAWA BARAT
+ORD_0000506,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 17:38,COD (Bayar di Tempat),2,0,0,440 gr,0,9.5,18.264,9.5,KOTA SUKABUMI,JAWA BARAT
+ORD_0000507,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-04 18:04,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,28.8,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000508,Gantungan Baju / Hanger,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-04 18:34,Online Payment,2,0,0,1000 gr,0,16,62.000,16,KAB. SERANG,BANTEN
+ORD_0000509,Sapu / Pembersih Lantai,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 18:41,SPayLater,1,0,0,2000 gr,3,15,26.226,18,KOTA BANDUNG,JAWA BARAT
+ORD_0000510,Keranjang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,2025-04-04 18:52,Saldo ShopeePay,20,0,0,6000 gr,0,0,0,17.5,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000511,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,SPX Hemat,2025-04-04 19:00,Online Payment,4,0,0,2000 gr,0,0,0,40.2,KOTA BUKITTINGGI,SUMATERA BARAT
+ORD_0000512,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-04 19:24,Indomaret/i.Saku,1,0,0,500 gr,0,0,0,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000513,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 19:39,SPayLater,1,0,0,1000 gr,0,10.5,42.410,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0000513,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 19:39,SPayLater,1,0,0,1000 gr,0,10.5,42.410,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0000514,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 19:55,Online Payment,1,0,0,550 gr,0,8,17.145,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000514,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 19:55,Online Payment,1,0,0,550 gr,0,8,17.145,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000515,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 19:59,Online Payment,2,0,0,400 gr,500,15,15.500,15.5,KAB. GARUT,JAWA BARAT
+ORD_0000516,Piring,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-04 20:42,Kartu Kredit/Debit,1,0,0,120 gr,0,9.5,9.500,9.5,KOTA DEPOK,JAWA BARAT
+ORD_0000517,Gantungan Baju / Hanger,Selesai,,SPX Standard,2025-04-04 21:22,SPayLater,1,0,0,400 gr,0,5.1,25.240,5.1,KAB. TANGERANG,BANTEN
+ORD_0000517,Aksesoris Pintu,Selesai,,SPX Standard,2025-04-04 21:22,SPayLater,1,0,0,400 gr,0,5.1,25.240,5.1,KAB. TANGERANG,BANTEN
+ORD_0000518,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 21:31,COD (Bayar di Tempat),1,0,0,2000 gr,2,30,150.145,32,KAB. SITUBONDO,JAWA TIMUR
+ORD_0000518,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 21:31,COD (Bayar di Tempat),1,0,0,2000 gr,2,30,150.145,32,KAB. SITUBONDO,JAWA TIMUR
+ORD_0000519,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Reguler (Cashless)-SPX Standard,2025-04-04 22:13,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000520,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-04 22:18,COD (Bayar di Tempat),1,0,0,100 gr,0,9.5,10.880,9.5,KAB. TANGERANG,BANTEN
+ORD_0000521,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 23:27,SeaBank Bayar Instan,1,0,0,500 gr,0,13,21.320,13,KAB. SUKABUMI,JAWA BARAT
+ORD_0000522,Mangkok,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Reguler (Cashless),2025-04-04 23:27,Kartu Kredit/Debit,1,0,0,300 gr,0,0,0,9.5,KOTA DEPOK,JAWA BARAT
+ORD_0000523,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 23:30,COD (Bayar di Tempat),1,0,0,100 gr,4.5,10,15.040,14.5,KOTA SEMARANG,JAWA TENGAH
+ORD_0000524,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-04 23:47,Online Payment,1,0,0,500 gr,5,15,26.570,20,KOTA JAMBI,JAMBI
+ORD_0000525,Mangkok,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 00:04,Kartu Kredit/Debit,1,0,0,300 gr,0,9.5,24.267,9.5,KOTA DEPOK,JAWA BARAT
+ORD_0000526,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 07:04,COD (Bayar di Tempat),1,0,0,100 gr,4,5,15.040,9,KOTA CIMAHI,JAWA BARAT
+ORD_0000527,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-05 07:47,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000527,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-05 07:47,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000527,Perlengkapan Packing,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-05 07:47,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000527,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-05 07:47,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000527,Pisau / Alat Potong,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-05 07:47,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000528,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 09:15,COD (Bayar di Tempat),1,0,0,300 gr,0,8,10.837,8,KOTA DEPOK,JAWA BARAT
+ORD_0000529,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 09:48,COD (Bayar di Tempat),5,0,0,600 gr,4.5,30,47.280,34.5,KAB. GIANYAR,BALI
+ORD_0000530,Mangkok,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 10:15,COD (Bayar di Tempat),1,0,0,300 gr,0,10,28.560,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000531,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-05 10:26,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,16,KAB. PONOROGO,JAWA TIMUR
+ORD_0000532,Seal / Baut / Roof,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-JNE Reguler,2025-04-05 10:53,Online Payment,2,0,0,200 gr,0,0,0,17,KAB. INDRAMAYU,JAWA BARAT
+ORD_0000533,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 12:50,Online Payment,1,0,0,5000 gr,7.2,20,77.825,27.2,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000534,Stempel / Alat Kantor,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-05 13:21,COD (Bayar di Tempat),1,0,0,50 gr,0,0,0,34.4,KOTA PARIAMAN,SUMATERA BARAT
+ORD_0000535,Piring,Selesai,,SPX Hemat,2025-04-05 14:37,COD (Bayar di Tempat),1,0,0,120 gr,0,14.7,14.000,14.7,KAB. TULANG BAWANG,LAMPUNG
+ORD_0000536,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 16:03,COD (Bayar di Tempat),1,0,0,1000 gr,0,10,17.120,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000537,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 16:27,SPayLater,1,0,0,1700 gr,0,20,8.725,20,KAB. TANGERANG,BANTEN
+ORD_0000538,Seal / Baut / Roof,Selesai,,Same Day-SPX Sameday,2025-04-05 16:58,Saldo ShopeePay,5,0,0,500 gr,0,28.5,84.400,28.5,KAB. TANGERANG,BANTEN
+ORD_0000539,Teko / Jug,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Reguler (Cashless)-SPX Standard,2025-04-05 17:06,SPayLater,1,0,0,1000 gr,0,0,0,13,KOTA BANDUNG,JAWA BARAT
+ORD_0000540,Peralatan Kamar Mandi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 17:09,COD (Bayar di Tempat),1,0,0,100 gr,0,12.5,10.400,12.5,KAB. CIREBON,JAWA BARAT
+ORD_0000541,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-05 18:57,Online Payment,20,0,0,7000 gr,0,19,125.392,19,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000542,Baskom / Mangkok Besar,Selesai,,SPX Hemat,2025-04-05 19:10,COD (Bayar di Tempat),6,0,0,1320 gr,0,14.7,49.672,14.7,KAB. LAMPUNG TENGAH,LAMPUNG
+ORD_0000543,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 19:12,Saldo ShopeePay,1,0,0,80 gr,0,9.5,6.900,9.5,KOTA TANGERANG,BANTEN
+ORD_0000544,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 20:52,COD (Bayar di Tempat),1,0,0,850 gr,0,14,27.520,14,KAB. PURWAKARTA,JAWA BARAT
+ORD_0000545,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-05 21:16,COD (Bayar di Tempat),1,0,0,750 gr,0,10,34.280,10,KAB. BEKASI,JAWA BARAT
+ORD_0000546,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-05 21:28,COD (Bayar di Tempat),2,0,0,400 gr,0,19.9,32.200,19.9,KAB. KAMPAR,RIAU
+ORD_0000547,Keranjang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Reguler (Cashless)-SPX Standard,2025-04-05 22:30,SPayLater,1,0,0,300 gr,0,0,0,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000548,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 22:51,COD (Bayar di Tempat),2,0,0,200 gr,16,20,37.400,36,KAB. BANGKA SELATAN,BANGKA BELITUNG
+ORD_0000549,Nampan / Tray,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-05 23:16,Saldo ShopeePay,1,0,0,800 gr,0,0,0,22,KOTA TANGERANG,BANTEN
+ORD_0000549,Spatula,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-05 23:16,Saldo ShopeePay,2,0,0,800 gr,0,0,0,22,KOTA TANGERANG,BANTEN
+ORD_0000550,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-05 23:46,Saldo ShopeePay,1,0,0,100 gr,8,0,17.521,8,KAB. BOGOR,JAWA BARAT
+ORD_0000551,Rak / Rak Serbaguna,Selesai,,Kargo-J&T Cargo,2025-04-05 23:53,Online Payment,1,0,0,5300 gr,0,25,104.400,25,KOTA JAMBI,JAMBI
+ORD_0000552,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-06 04:27,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000553,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 06:14,SeaBank Bayar Instan,1,0,0,1100 gr,0,10,42.596,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000553,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 06:14,SeaBank Bayar Instan,1,0,0,1100 gr,0,10,42.596,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000553,Perlengkapan Packing,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 06:14,SeaBank Bayar Instan,1,0,0,1100 gr,0,10,42.596,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000554,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 08:09,COD (Bayar di Tempat),6,0,0,1200 gr,12.2,20,54.248,32.2,KAB. WAJO,SULAWESI SELATAN
+ORD_0000555,Celengan,Selesai,,SPX Hemat,2025-04-06 08:12,COD (Bayar di Tempat),1,0,0,500 gr,0,9.9,18.680,9.9,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000556,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-06 08:59,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000556,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-06 08:59,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000556,Perlengkapan Packing,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-06 08:59,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000556,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-06 08:59,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000556,Pisau / Alat Potong,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Instant (Versi Lama),2025-04-06 08:59,Online Payment,1,0,0,1810 gr,0,0,0,18,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000557,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 08:59,COD (Bayar di Tempat),1,0,0,900 gr,6.5,25,40.520,31.5,KAB. BANJAR,KALIMANTAN SELATAN
+ORD_0000558,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 09:01,Online Payment,2,0,0,1000 gr,0,10,31.000,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000559,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 09:27,COD (Bayar di Tempat),1,0,0,500 gr,0,8,15.144,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000560,Other,Selesai,,J&T Cargo,2025-04-06 09:32,Kartu Kredit/Debit,1,0,0,16000 gr,63.193,0,548.177,63.193,KOTA PANGKAL PINANG,BANGKA BELITUNG
+ORD_0000560,Other,Selesai,,J&T Cargo,2025-04-06 09:32,Kartu Kredit/Debit,1,0,0,16000 gr,63.193,0,548.177,63.193,KOTA PANGKAL PINANG,BANGKA BELITUNG
+ORD_0000561,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 10:25,Saldo ShopeePay,1,0,0,500 gr,0,8,22.900,8,KAB. BEKASI,JAWA BARAT
+ORD_0000562,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-06 10:25,COD (Bayar di Tempat),2,0,0,400 gr,700,20,33.968,20.7,KAB. PASAMAN BARAT,SUMATERA BARAT
+ORD_0000563,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 10:56,COD (Bayar di Tempat),1,0,0,300 gr,0,14,12.960,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000564,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 11:42,COD (Bayar di Tempat),1,0,0,1000 gr,1,15,15.040,16,KAB. PAMEKASAN,JAWA TIMUR
+ORD_0000565,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 14:47,COD (Bayar di Tempat),1,0,0,200 gr,0,9.5,17.120,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000566,Celengan,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-06 14:57,Saldo ShopeePay,1,0,0,1250 gr,0,48,49.900,48,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000566,Baskom / Mangkok Besar,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-06 14:57,Saldo ShopeePay,1,0,0,1250 gr,0,48,49.900,48,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000567,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 15:27,COD (Bayar di Tempat),1,0,0,200 gr,0,9.5,20.760,9.5,KAB. TANGERANG,BANTEN
+ORD_0000567,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 15:27,COD (Bayar di Tempat),1,0,0,200 gr,0,9.5,20.760,9.5,KAB. TANGERANG,BANTEN
+ORD_0000568,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,2025-04-06 15:55,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,8,KAB. TANGERANG,BANTEN
+ORD_0000569,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-06 16:25,Online Payment,20,0,0,7000 gr,0,19,119.287,19,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000570,Teko / Jug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 16:27,Saldo ShopeePay,1,0,0,1000 gr,0,15.5,32.465,15.5,KOTA SURABAYA,JAWA TIMUR
+ORD_0000571,Aksesoris Pintu,Selesai,,J&T Express,2025-04-06 16:29,SPayLater,1,0,0,80 gr,3,5,9.080,8,KAB. TANGERANG,BANTEN
+ORD_0000572,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 16:47,Saldo ShopeePay,1,0,0,1000 gr,0,10,40.400,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000572,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-06 16:47,Saldo ShopeePay,1,0,0,1000 gr,0,10,40.400,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000573,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 16:55,Saldo ShopeePay,1,0,0,2600 gr,1,50,77.900,51,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000574,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,J&T Cargo,2025-04-06 17:23,Online Payment,5,0,0,3250 gr,0,0,0,20.22,KOTA JAMBI,JAMBI
+ORD_0000575,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 18:20,COD (Bayar di Tempat),2,0,0,160 gr,0,20,11.400,20,KOTA JAMBI,JAMBI
+ORD_0000576,Gantungan Baju / Hanger,Selesai,,Hemat Kargo-SPX Hemat,2025-04-06 19:09,COD (Bayar di Tempat),1,0,0,600 gr,18.5,20,32.757,38.5,KAB. SERUYAN,KALIMANTAN TENGAH
+ORD_0000577,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-07 01:27,COD (Bayar di Tempat),3,0,0,1500 gr,0,0,0,69,KAB. KERINCI,JAMBI
+ORD_0000578,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 06:55,Online Payment,10,0,0,2000 gr,0,18,67.000,18,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000579,Other,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-07 08:09,Online Payment,1,0,0,7000 gr,8,20,108.000,28,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000580,Perlengkapan Packing,Selesai,,J&T Cargo,2025-04-07 08:23,Saldo ShopeePay,1,0,0,5010 gr,10.11,0,118.543,10.11,KAB. BOGOR,JAWA BARAT
+ORD_0000580,Other,Selesai,,J&T Cargo,2025-04-07 08:23,Saldo ShopeePay,1,0,0,5010 gr,10.11,0,118.543,10.11,KAB. BOGOR,JAWA BARAT
+ORD_0000581,Bangku / Kursi Kecil,Selesai,,SPX Hemat,2025-04-07 09:10,COD (Bayar di Tempat),1,0,0,1000 gr,200,15,21.488,15.2,KAB. BATANG HARI,JAMBI
+ORD_0000582,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-07 11:05,Saldo ShopeePay,1,0,0,500 gr,0,0,0,7.5,KOTA SERANG,BANTEN
+ORD_0000583,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-07 11:07,Online Payment,1,0,0,500 gr,0,0,0,8,KAB. BOGOR,JAWA BARAT
+ORD_0000584,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 11:33,COD (Bayar di Tempat),1,0,0,80 gr,0,9,6.720,9,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000585,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-07 11:37,COD (Bayar di Tempat),1,0,0,110 gr,0,0,0,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000585,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-07 11:37,COD (Bayar di Tempat),1,0,0,110 gr,0,0,0,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000586,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 14:00,Saldo ShopeePay,1,0,0,1000 gr,0,16,39.900,16,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000586,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 14:00,Saldo ShopeePay,1,0,0,1000 gr,0,16,39.900,16,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000587,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-07 14:19,COD (Bayar di Tempat),1,0,0,650 gr,0,0,0,8,KAB. BEKASI,JAWA BARAT
+ORD_0000588,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 14:29,COD (Bayar di Tempat),1,0,0,650 gr,0,8,26.746,8,KAB. BEKASI,JAWA BARAT
+ORD_0000589,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-07 14:41,Online Payment,20,0,0,7000 gr,0,19,132.000,19,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000590,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 14:48,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,21.800,8,KAB. BOGOR,JAWA BARAT
+ORD_0000591,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 15:12,COD (Bayar di Tempat),1,0,0,500 gr,0,10.5,22.840,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0000592,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 15:34,Online Payment,2,0,0,160 gr,0,10,12.000,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000593,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 15:48,Online Payment,3,0,0,300 gr,0,8,30.500,8,KOTA DEPOK,JAWA BARAT
+ORD_0000594,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 16:29,Saldo ShopeePay,1,0,0,500 gr,0,7.5,15.500,7.5,KOTA SERANG,BANTEN
+ORD_0000595,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-07 16:38,COD (Bayar di Tempat),1,0,0,80 gr,0,0,0,12,KAB. INDRAMAYU,JAWA BARAT
+ORD_0000596,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 16:40,SPayLater,1,0,0,200 gr,4,5,10.090,9,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000597,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 16:43,COD (Bayar di Tempat),1,0,0,300 gr,15.5,20,32.720,35.5,KAB. BANGKA,BANGKA BELITUNG
+ORD_0000598,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 16:49,Online Payment,1,0,0,500 gr,0,9.5,18.000,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000599,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 17:13,COD (Bayar di Tempat),1,0,0,200 gr,0,17,16.612,17,KAB. GROBOGAN,JAWA TENGAH
+ORD_0000600,Nampan / Tray,Selesai,,SPX Hemat,2025-04-07 20:19,Saldo ShopeePay,1,0,0,1700 gr,0,19.8,5.000,19.8,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000601,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 20:42,COD (Bayar di Tempat),1,0,0,500 gr,0,10,22.840,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000602,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 21:20,Saldo ShopeePay,1,0,0,1000 gr,0,10,39.900,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000602,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 21:20,Saldo ShopeePay,1,0,0,1000 gr,0,10,39.900,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000603,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 21:23,COD (Bayar di Tempat),1,0,0,100 gr,0,10,10.880,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000604,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 21:25,Online Payment,2,0,0,1000 gr,0,10,44.000,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000605,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 22:16,Saldo ShopeePay,1,0,0,550 gr,0,10,21.290,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000605,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-07 22:16,Saldo ShopeePay,1,0,0,550 gr,0,10,21.290,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000606,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-07 22:32,COD (Bayar di Tempat),3,0,0,1500 gr,0,0,0,69,KAB. KERINCI,JAMBI
+ORD_0000607,Teko / Jug,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Reguler (Cashless)-SPX Standard,2025-04-07 23:05,Saldo ShopeePay,1,0,0,1000 gr,0,0,0,17,KOTA YOGYAKARTA,DI YOGYAKARTA
+ORD_0000608,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-07 23:20,COD (Bayar di Tempat),1,0,0,500 gr,0,8,22.840,8,KOTA DEPOK,JAWA BARAT
+ORD_0000609,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 01:23,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.680,8,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000610,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 03:09,Saldo ShopeePay,2,0,0,160 gr,0,10,9.463,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000611,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 04:32,Saldo ShopeePay,1,0,0,400 gr,0,14.5,13.900,14.5,KOTA SURAKARTA (SOLO),JAWA TENGAH
+ORD_0000612,Teko / Jug,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-08 05:22,SPayLater,1,0,0,1000 gr,0,14,32.862,14,KAB. BANDUNG,JAWA BARAT
+ORD_0000613,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-08 07:47,Saldo ShopeePay,2,0,0,1500 gr,0,0,0,18,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000613,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-08 07:47,Saldo ShopeePay,1,0,0,1500 gr,0,0,0,18,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000614,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 07:51,COD (Bayar di Tempat),1,0,0,100 gr,5,5,16.080,10,KOTA BANDUNG,JAWA BARAT
+ORD_0000615,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 08:04,COD (Bayar di Tempat),1,0,0,180 gr,0,9.5,15.560,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000615,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 08:04,COD (Bayar di Tempat),1,0,0,180 gr,0,9.5,15.560,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000616,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 08:11,Saldo ShopeePay,3,0,0,2000 gr,0,18,73.900,18,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000616,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 08:11,Saldo ShopeePay,1,0,0,2000 gr,0,18,73.900,18,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000617,Seal / Baut / Roof,Selesai,,Kargo-J&T Cargo,2025-04-08 08:47,Saldo ShopeePay,1,0,0,12000 gr,0,29,1.359.900,29,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000618,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 09:08,COD (Bayar di Tempat),1,0,0,2000 gr,52,15,70.720,67,KAB. JEMBRANA,BALI
+ORD_0000619,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 09:17,COD (Bayar di Tempat),1,0,0,500 gr,0,8,19.720,8,KAB. BEKASI,JAWA BARAT
+ORD_0000620,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 09:23,COD (Bayar di Tempat),1,0,0,200 gr,0,14.5,16.302,14.5,KOTA YOGYAKARTA,DI YOGYAKARTA
+ORD_0000621,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 10:56,Online Payment,1,0,0,600 gr,0,14.5,22.000,14.5,KAB. BANTUL,DI YOGYAKARTA
+ORD_0000622,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 11:11,Alfamart/Alfamidi/Dan+Dan,1,0,0,140 gr,10,0,28.500,10,KOTA BANDUNG,JAWA BARAT
+ORD_0000623,Pengolah Bumbu / Sayur,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 11:45,COD (Bayar di Tempat),1,0,0,700 gr,1,20,85.240,21,KOTA PEKANBARU,RIAU
+ORD_0000624,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 12:58,COD (Bayar di Tempat),1,0,0,1500 gr,2.5,20,35.320,22.5,KAB. KARAWANG,JAWA BARAT
+ORD_0000625,Botol / Gelas / Mug,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Hemat Kargo-SPX Hemat,2025-04-08 13:35,Saldo ShopeePay,1,0,0,800 gr,0,0,0,14.5,KOTA SEMARANG,JAWA TENGAH
+ORD_0000626,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 13:40,Saldo ShopeePay,1,0,0,500 gr,500,15,22.400,15.5,KAB. TEGAL,JAWA TENGAH
+ORD_0000627,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-08 14:48,Online Payment,25,0,0,8750 gr,3,20,167.500,23,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000628,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Reguler (Cashless),2025-04-08 15:23,Online Payment,1,0,0,3600 gr,0,0,0,34,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000628,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Reguler (Cashless),2025-04-08 15:23,Online Payment,1,0,0,3600 gr,0,0,0,34,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000628,Spatula,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Reguler (Cashless),2025-04-08 15:23,Online Payment,1,0,0,3600 gr,0,0,0,34,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000629,Pengolah Bumbu / Sayur,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-08 16:20,COD (Bayar di Tempat),1,0,0,150 gr,0,0,0,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000630,Pisau / Alat Potong,Batal,Dibatalkan oleh Penjual. Alasan: Produk habis,SPX Standard,2025-04-08 17:15,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,9.2,KOTA SURABAYA,JAWA TIMUR
+ORD_0000631,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 18:14,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000632,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 18:39,SeaBank Bayar Instan,1,0,0,500 gr,1,15,19.000,16,KAB. PEKALONGAN,JAWA TENGAH
+ORD_0000633,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 18:49,COD (Bayar di Tempat),3,0,0,300 gr,0,17,27.520,17,KAB. KUDUS,JAWA TENGAH
+ORD_0000634,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 19:26,COD (Bayar di Tempat),2,0,0,160 gr,1,15,12.440,16,KAB. TUBAN,JAWA TIMUR
+ORD_0000635,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 19:31,Online Payment,1,0,0,200 gr,0,8,17.500,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000636,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-08 19:31,COD (Bayar di Tempat),1,0,0,200 gr,1.9,20,18.576,21.9,KAB. PADANG PARIAMAN,SUMATERA BARAT
+ORD_0000637,Plastik / Wadah Plastik,Selesai,,SPX Hemat,2025-04-08 19:51,COD (Bayar di Tempat),1,0,0,900 gr,4.1,20,46.864,24.1,KOTA GUNUNGSITOLI,SUMATERA UTARA
+ORD_0000637,Sikat / Pembersih,Selesai,,SPX Hemat,2025-04-08 19:51,COD (Bayar di Tempat),2,0,0,900 gr,4.1,20,46.864,24.1,KOTA GUNUNGSITOLI,SUMATERA UTARA
+ORD_0000637,Keranjang,Selesai,,SPX Hemat,2025-04-08 19:51,COD (Bayar di Tempat),2,0,0,900 gr,4.1,20,46.864,24.1,KOTA GUNUNGSITOLI,SUMATERA UTARA
+ORD_0000638,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 19:51,Online Payment,1,0,0,2600 gr,5.8,15,34.256,20.8,KAB. BOGOR,JAWA BARAT
+ORD_0000638,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 19:51,Online Payment,1,0,0,2600 gr,5.8,15,34.256,20.8,KAB. BOGOR,JAWA BARAT
+ORD_0000639,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 19:53,COD (Bayar di Tempat),1,0,0,200 gr,1,15,17.640,16,KAB. SUMEDANG,JAWA BARAT
+ORD_0000640,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 20:05,COD (Bayar di Tempat),2,0,0,1000 gr,0,10,36.152,10,KOTA BOGOR,JAWA BARAT
+ORD_0000641,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 20:23,Online Payment,2,0,0,200 gr,0,10,21.000,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000642,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 20:24,COD (Bayar di Tempat),1,0,0,500 gr,0,14,18.576,14,KAB. BANDUNG,JAWA BARAT
+ORD_0000643,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-08 20:30,COD (Bayar di Tempat),1,0,0,500 gr,0,13,18.680,13,KAB. SERANG,BANTEN
+ORD_0000644,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 20:49,Online Payment,1,0,0,110 gr,0,14,13.500,14,KAB. KARAWANG,JAWA BARAT
+ORD_0000644,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 20:49,Online Payment,1,0,0,110 gr,0,14,13.500,14,KAB. KARAWANG,JAWA BARAT
+ORD_0000645,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-08 21:16,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.680,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000646,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-08 21:18,Online Payment,2,0,0,200 gr,0,9.4,20.000,9.4,KOTA JAMBI,JAMBI
+ORD_0000647,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-08 21:36,COD (Bayar di Tempat),10,0,0,2500 gr,0,0,0,20.8,KOTA TANGERANG,BANTEN
+ORD_0000648,Seal / Baut / Roof,Selesai,,Kargo-J&T Cargo,2025-04-08 22:19,Saldo ShopeePay,100,0,300,10000 gr,0,25,1.393.900,25,KAB. TANGERANG,BANTEN
+ORD_0000649,Peralatan Kamar Mandi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 07:03,COD (Bayar di Tempat),1,0,0,100 gr,1,15,12.440,16,KAB. PASURUAN,JAWA TIMUR
+ORD_0000650,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Reguler (Cashless)-SPX Standard,2025-04-09 07:21,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,19,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000651,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 08:07,COD (Bayar di Tempat),1,0,0,3000 gr,10,20,64.440,30,KAB. BEKASI,JAWA BARAT
+ORD_0000652,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-09 09:40,Online Payment,50,0,0,10000 gr,21.5,20,334.812,41.5,KOTA PEKALONGAN,JAWA TENGAH
+ORD_0000653,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-09 10:40,Saldo ShopeePay,2,0,0,500 gr,0,31.5,52.900,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000653,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-09 10:40,Saldo ShopeePay,2,0,0,500 gr,0,31.5,52.900,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000653,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-09 10:40,Saldo ShopeePay,2,0,0,500 gr,0,31.5,52.900,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000653,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-09 10:40,Saldo ShopeePay,2,0,0,500 gr,0,31.5,52.900,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000653,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-09 10:40,Saldo ShopeePay,2,0,0,500 gr,0,31.5,52.900,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000654,Lunch Box / Rantang,Selesai,,SPX Hemat,2025-04-09 10:59,Saldo ShopeePay,2,0,0,500 gr,0,8.9,20.853,8.9,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000655,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 11:26,COD (Bayar di Tempat),1,0,0,500 gr,0,13,18.576,13,KAB. SERANG,BANTEN
+ORD_0000656,Pengolah Bumbu / Sayur,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 12:31,COD (Bayar di Tempat),2,0,0,1200 gr,25.5,40,110.720,65.5,KAB. MINAHASA SELATAN,SULAWESI UTARA
+ORD_0000657,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 12:34,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,21.800,8,KAB. BEKASI,JAWA BARAT
+ORD_0000658,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 12:41,SPayLater,1,0,0,500 gr,1,15,23.220,16,KAB. MAJALENGKA,JAWA BARAT
+ORD_0000659,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 12:53,SeaBank Bayar Instan,1,0,0,180 gr,0,17,11.941,17,KOTA SURABAYA,JAWA TIMUR
+ORD_0000659,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 12:53,SeaBank Bayar Instan,1,0,0,180 gr,0,17,11.941,17,KOTA SURABAYA,JAWA TIMUR
+ORD_0000660,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:16,Saldo ShopeePay,1,0,0,260 gr,0,10,31.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000660,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:16,Saldo ShopeePay,1,0,0,260 gr,0,10,31.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000660,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:16,Saldo ShopeePay,1,0,0,260 gr,0,10,31.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000660,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:16,Saldo ShopeePay,1,0,0,260 gr,0,10,31.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000661,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:19,COD (Bayar di Tempat),3,0,0,600 gr,0,17,47.276,17,KAB. CIREBON,JAWA BARAT
+ORD_0000662,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 14:27,COD (Bayar di Tempat),1,0,0,200 gr,0,9.5,17.120,9.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000663,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 14:44,COD (Bayar di Tempat),1,0,0,500 gr,0,13,18.576,13,KAB. LEBAK,BANTEN
+ORD_0000664,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 15:27,COD (Bayar di Tempat),1,0,0,1700 gr,40,25,110.850,65,KAB. MOROWALI,SULAWESI TENGAH
+ORD_0000665,Gantungan Baju / Hanger,Selesai,,Same Day-SPX Sameday,2025-04-09 15:49,Saldo ShopeePay,3,0,0,1800 gr,17.5,0,55.400,17.5,KOTA TANGERANG,BANTEN
+ORD_0000666,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 16:27,COD (Bayar di Tempat),2,0,0,800 gr,17.3,25,60.238,42.3,KAB. KEPULAUAN MENTAWAI,SUMATERA BARAT
+ORD_0000667,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 16:36,Saldo ShopeePay,1,0,0,500 gr,0,9,18.900,9,KAB. BANDUNG,JAWA BARAT
+ORD_0000668,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 18:33,Saldo ShopeePay,1,0,0,500 gr,15,15,33.900,30,KAB. KUBU RAYA,KALIMANTAN BARAT
+ORD_0000669,Seal / Baut / Roof,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-09 19:16,Online Payment,4,0,0,400 gr,0,0,0,33.5,KAB. TAPIN,KALIMANTAN SELATAN
+ORD_0000670,Stempel / Alat Kantor,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-09 19:53,COD (Bayar di Tempat),1,0,0,50 gr,0,0,0,17,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000671,Celengan,Selesai,,SPX Standard,2025-04-09 19:55,COD (Bayar di Tempat),1,0,0,500 gr,3.3,15,22.112,18.3,KOTA PANGKAL PINANG,BANGKA BELITUNG
+ORD_0000672,Stempel / Alat Kantor,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 19:57,Online Payment,1,0,0,50 gr,1,15,30.500,16,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000673,Tempat Nasi,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-09 20:19,Saldo ShopeePay,1,0,0,5000 gr,0,0,0,31.5,KOTA SERANG,BANTEN
+ORD_0000674,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-09 20:39,SPayLater,1,0,0,6000 gr,801,20,113.808,20.801,KOTA BANDUNG,JAWA BARAT
+ORD_0000675,Stempel / Alat Kantor,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-09 21:41,COD (Bayar di Tempat),1,0,0,50 gr,0,0,0,16,KAB. MALANG,JAWA TIMUR
+ORD_0000676,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-09 21:42,COD (Bayar di Tempat),3,0,0,600 gr,0,16,47.800,16,KAB. PACITAN,JAWA TIMUR
+ORD_0000677,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 22:29,Saldo ShopeePay,1,0,0,400 gr,0,9.5,26.638,9.5,KOTA TANGERANG,BANTEN
+ORD_0000677,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-09 22:29,Saldo ShopeePay,1,0,0,400 gr,0,9.5,26.638,9.5,KOTA TANGERANG,BANTEN
+ORD_0000678,Keranjang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Reguler (Cashless)-SPX Standard,2025-04-10 02:40,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,17,KAB. SUMENEP,JAWA TIMUR
+ORD_0000679,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-10 05:44,Saldo ShopeePay,1,0,0,100 gr,6.5,0,17.400,6.5,KAB. BEKASI,JAWA BARAT
+ORD_0000680,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 05:49,COD (Bayar di Tempat),1,0,0,200 gr,0,17,13.480,17,KAB. BLITAR,JAWA TIMUR
+ORD_0000681,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 07:19,Saldo ShopeePay,1,0,0,500 gr,0,8,18.900,8,KOTA BEKASI,JAWA BARAT
+ORD_0000682,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 07:37,COD (Bayar di Tempat),3,0,0,750 gr,0,18,15.000,18,KAB. WONOSOBO,JAWA TENGAH
+ORD_0000683,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 09:09,Online Payment,1,0,0,100 gr,0,10,10.500,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000684,Seal / Baut / Roof,Selesai,,Same Day-SPX Sameday,2025-04-10 09:58,Saldo ShopeePay,50,0,150,5000 gr,0,28.5,705.150,28.5,KAB. TANGERANG,BANTEN
+ORD_0000685,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 11:15,COD (Bayar di Tempat),2,0,0,400 gr,10,25,43.640,35,KAB. OGAN KOMERING ULU TIMUR,SUMATERA SELATAN
+ORD_0000686,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 11:21,SPayLater,1,0,0,500 gr,0,8,22.210,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000687,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-10 11:21,Online Payment,1,0,0,2000 gr,0,0,0,20.7,KOTA TASIKMALAYA,JAWA BARAT
+ORD_0000687,Keranjang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-10 11:21,Online Payment,1,0,0,2000 gr,0,0,0,20.7,KOTA TASIKMALAYA,JAWA BARAT
+ORD_0000688,Plastik / Wadah Plastik,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Peralatan Makan,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Other,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Pisau / Alat Potong,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Rak / Rak Serbaguna,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Aksesoris Pintu,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000688,Sapu / Pembersih Lantai,Selesai,,Kargo-J&T Cargo,2025-04-10 12:14,Saldo ShopeePay,1,0,0,7550 gr,1,20,169.200,21,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000689,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 12:22,COD (Bayar di Tempat),1,0,0,100 gr,10.5,5,20.800,15.5,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0000690,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 12:28,Saldo ShopeePay,1,0,0,1000 gr,0,8,20.900,8,KAB. TANGERANG,BANTEN
+ORD_0000691,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 12:36,COD (Bayar di Tempat),2,0,0,160 gr,0,9.5,12.440,9.5,KOTA TANGERANG,BANTEN
+ORD_0000692,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-10 12:38,COD (Bayar di Tempat),2,0,0,160 gr,0,0,0,9.5,KOTA TANGERANG,BANTEN
+ORD_0000693,Perlengkapan Packing,Selesai,,SPX Standard,2025-04-10 12:55,Saldo ShopeePay,1,0,0,610 gr,0,5.4,26.800,5.4,KAB. LEBAK,BANTEN
+ORD_0000693,Celengan,Selesai,,SPX Standard,2025-04-10 12:55,Saldo ShopeePay,1,0,0,610 gr,0,5.4,26.800,5.4,KAB. LEBAK,BANTEN
+ORD_0000693,Perlengkapan Packing,Selesai,,SPX Standard,2025-04-10 12:55,Saldo ShopeePay,1,0,0,610 gr,0,5.4,26.800,5.4,KAB. LEBAK,BANTEN
+ORD_0000694,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 13:09,Online Payment,1,0,0,1000 gr,0,10,16.500,10,KAB. BEKASI,JAWA BARAT
+ORD_0000695,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-10 13:15,COD (Bayar di Tempat),1,0,0,100 gr,0,0,0,8,KAB. BOGOR,JAWA BARAT
+ORD_0000696,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 13:19,COD (Bayar di Tempat),1,0,0,1000 gr,0,17,32.720,17,KAB. SUMENEP,JAWA TIMUR
+ORD_0000697,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 13:49,COD (Bayar di Tempat),1,0,0,500 gr,1,15,19.616,16,KAB. KENDAL,JAWA TENGAH
+ORD_0000698,Baskom / Mangkok Besar,Selesai,,SPX Express Point,2025-04-10 14:00,Online Payment,1,0,0,6600 gr,15.5,40,77.051,55.5,KOTA DENPASAR,BALI
+ORD_0000698,Baskom / Mangkok Besar,Selesai,,SPX Express Point,2025-04-10 14:00,Online Payment,1,0,0,6600 gr,15.5,40,77.051,55.5,KOTA DENPASAR,BALI
+ORD_0000698,Baskom / Mangkok Besar,Selesai,,SPX Express Point,2025-04-10 14:00,Online Payment,1,0,0,6600 gr,15.5,40,77.051,55.5,KOTA DENPASAR,BALI
+ORD_0000699,Tempat Nasi,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,2025-04-10 14:02,COD (Bayar di Tempat),4,0,0,20000 gr,0,0,0,150,KOTA SERANG,BANTEN
+ORD_0000700,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 14:36,COD (Bayar di Tempat),1,0,0,500 gr,16.5,20,35.840,36.5,KAB. ROKAN HILIR,RIAU
+ORD_0000701,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 14:50,Saldo ShopeePay,4,0,0,400 gr,0,16,70.893,16,KAB. TUBAN,JAWA TIMUR
+ORD_0000702,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 14:52,COD (Bayar di Tempat),2,0,0,800 gr,1,15,27.000,16,KAB. CILACAP,JAWA TENGAH
+ORD_0000703,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 15:04,Online Payment,1,0,0,500 gr,0,8,19.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0000704,Gantungan Baju / Hanger,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,1,0,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000704,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,3,0,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000704,Other,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,1,1,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000704,Saringan / Strainer,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,1,0,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000704,Pisau / Alat Potong,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,1,1,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000704,Nampan / Tray,Selesai,,SPX Hemat,2025-04-10 15:54,Saldo ShopeePay,2,0,0,2170 gr,0,35.8,122.318,35.8,KAB. TANJUNG JABUNG TIMUR,JAMBI
+ORD_0000705,Other,Selesai,,SPX Standard,2025-04-10 16:17,Saldo ShopeePay,1,0,0,500 gr,0,5.1,34.584,5.1,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000706,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 16:49,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA BEKASI,JAWA BARAT
+ORD_0000707,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-10 16:56,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,22.840,9.5,KOTA TANGERANG,BANTEN
+ORD_0000708,Peralatan Kamar Mandi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 17:51,COD (Bayar di Tempat),1,0,0,100 gr,0,12.5,11.400,12.5,KAB. CIREBON,JAWA BARAT
+ORD_0000709,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 18:42,COD (Bayar di Tempat),1,0,0,2000 gr,1,15,19.200,16,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000710,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-10 19:04,COD (Bayar di Tempat),1,0,0,400 gr,0,0,0,16,KAB. PROBOLINGGO,JAWA TIMUR
+ORD_0000711,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 19:39,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA BOGOR,JAWA BARAT
+ORD_0000712,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 20:20,COD (Bayar di Tempat),1,0,0,500 gr,0,16,18.680,16,KAB. PATI,JAWA TENGAH
+ORD_0000713,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 20:21,SPayLater,1,0,0,500 gr,0,8,22.210,8,KAB. BOGOR,JAWA BARAT
+ORD_0000714,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 20:36,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BEKASI,JAWA BARAT
+ORD_0000715,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 21:13,COD (Bayar di Tempat),4,0,0,2000 gr,9,20,68.600,29,KAB. BANTUL,DI YOGYAKARTA
+ORD_0000716,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 21:29,COD (Bayar di Tempat),2,0,0,400 gr,3,20,35.668,23,KOTA DENPASAR,BALI
+ORD_0000717,Nampan / Tray,Selesai,,J&T Cargo,2025-04-10 21:30,Saldo ShopeePay,2,0,0,10000 gr,5.289,21,189.489,26.289,KAB. MAJALENGKA,JAWA BARAT
+ORD_0000718,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 21:33,Saldo ShopeePay,1,0,0,500 gr,0,8,18.900,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000719,Celengan,Selesai,,SPX Hemat,2025-04-10 21:37,COD (Bayar di Tempat),1,0,0,500 gr,0,12.9,18.576,12.9,KAB. BENGKULU UTARA,BENGKULU
+ORD_0000720,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 22:17,COD (Bayar di Tempat),1,0,0,300 gr,0,12.5,12.960,12.5,KAB. CIREBON,JAWA BARAT
+ORD_0000721,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-10 22:51,COD (Bayar di Tempat),1,0,0,100 gr,3,5,14.000,8,KOTA TANGERANG,BANTEN
+ORD_0000722,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-11 02:51,Online Payment,1,0,0,500 gr,0,0,0,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000723,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 05:24,COD (Bayar di Tempat),1,0,0,500 gr,0,12,18.680,12,KAB. BANDUNG,JAWA BARAT
+ORD_0000724,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,SPX Standard,2025-04-11 07:34,COD (Bayar di Tempat),1,0,0,110 gr,0,0,0,6.7,KOTA BANDUNG,JAWA BARAT
+ORD_0000724,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,SPX Standard,2025-04-11 07:34,COD (Bayar di Tempat),1,0,0,110 gr,0,0,0,6.7,KOTA BANDUNG,JAWA BARAT
+ORD_0000725,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 07:57,Saldo ShopeePay,1,0,0,1000 gr,0,8,34.702,8,KOTA BOGOR,JAWA BARAT
+ORD_0000725,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 07:57,Saldo ShopeePay,1,0,0,1000 gr,0,8,34.702,8,KOTA BOGOR,JAWA BARAT
+ORD_0000726,Aksesoris Pintu,Selesai,,SPX Standard,2025-04-11 07:58,COD (Bayar di Tempat),2,0,0,210 gr,0,6.7,22.320,6.7,KOTA BANDUNG,JAWA BARAT
+ORD_0000726,Aksesoris Pintu,Selesai,,SPX Standard,2025-04-11 07:58,COD (Bayar di Tempat),1,0,0,210 gr,0,6.7,22.320,6.7,KOTA BANDUNG,JAWA BARAT
+ORD_0000727,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 08:05,SeaBank Bayar Instan,1,0,0,500 gr,0,10,17.900,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000728,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 08:36,COD (Bayar di Tempat),1,0,0,500 gr,0,10.5,21.800,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0000729,Rak / Rak Serbaguna,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-11 08:46,COD (Bayar di Tempat),1,0,0,700 gr,0,0,0,21,KOTA PADANG,SUMATERA BARAT
+ORD_0000730,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 09:26,Saldo ShopeePay,2,0,0,1000 gr,0,11.5,35.000,11.5,KOTA TASIKMALAYA,JAWA BARAT
+ORD_0000731,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 09:43,COD (Bayar di Tempat),1,0,0,100 gr,10.5,5,21.800,15.5,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0000732,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 10:24,COD (Bayar di Tempat),1,0,0,500 gr,10,0,33.240,10,KOTA BANDUNG,JAWA BARAT
+ORD_0000733,Baskom / Mangkok Besar,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-11 10:38,COD (Bayar di Tempat),1,0,0,3000 gr,0,0,0,108,KAB. MERANGIN,JAMBI
+ORD_0000734,Pisau / Alat Potong,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 10:42,Saldo ShopeePay,6,0,0,420 gr,0,17,55.900,17,KOTA SEMARANG,JAWA TENGAH
+ORD_0000735,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 11:08,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000736,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 11:40,COD (Bayar di Tempat),1,0,0,3200 gr,800,20,106.482,20.8,KOTA BEKASI,JAWA BARAT
+ORD_0000737,Other,Selesai,,Same Day-SPX Sameday,2025-04-11 12:16,Saldo ShopeePay,1,0,0,5000 gr,0,17.5,46.700,17.5,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000738,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 12:25,Online Payment,1,0,0,500 gr,0,8,18.140,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000739,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-11 12:26,COD (Bayar di Tempat),1,0,0,200 gr,0,14.4,17.120,14.4,KAB. OGAN KOMERING ILIR,SUMATERA SELATAN
+ORD_0000740,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 12:55,Saldo ShopeePay,1,0,0,600 gr,0,10,16.900,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000740,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 12:55,Saldo ShopeePay,1,0,0,600 gr,0,10,16.900,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000741,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-11 13:16,COD (Bayar di Tempat),2,0,0,220 gr,0,0,0,36,KAB. TULANG BAWANG,LAMPUNG
+ORD_0000741,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-11 13:16,COD (Bayar di Tempat),2,0,0,220 gr,0,0,0,36,KAB. TULANG BAWANG,LAMPUNG
+ORD_0000742,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 13:25,COD (Bayar di Tempat),2,0,0,800 gr,0,10,39.480,10,KAB. KARAWANG,JAWA BARAT
+ORD_0000743,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 14:40,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000744,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 14:45,COD (Bayar di Tempat),1,0,0,500 gr,15.4,20,34.592,35.4,KAB. BANGKA TENGAH,BANGKA BELITUNG
+ORD_0000745,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 16:16,SPayLater,1,0,0,500 gr,0,13,22.210,13,KAB. LEBAK,BANTEN
+ORD_0000746,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 17:59,Saldo ShopeePay,1,0,0,1000 gr,0,10,34.900,10,KAB. BOGOR,JAWA BARAT
+ORD_0000746,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 17:59,Saldo ShopeePay,1,0,0,1000 gr,0,10,34.900,10,KAB. BOGOR,JAWA BARAT
+ORD_0000747,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 19:46,COD (Bayar di Tempat),2,0,0,400 gr,0,17,33.240,17,KAB. JEPARA,JAWA TENGAH
+ORD_0000748,Tempat Nasi,Selesai,,SPX Hemat,2025-04-11 20:31,COD (Bayar di Tempat),1,0,0,1000 gr,0,9.4,20.599,9.4,KAB. KEDIRI,JAWA TIMUR
+ORD_0000749,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 20:39,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000750,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 20:41,COD (Bayar di Tempat),1,0,0,500 gr,8,0,26.896,8,KAB. BOGOR,JAWA BARAT
+ORD_0000751,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 20:45,COD (Bayar di Tempat),1,0,0,300 gr,0,10,11.400,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000752,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 20:53,COD (Bayar di Tempat),6,0,0,1200 gr,0,40,97.720,40,KAB. SANGGAU,KALIMANTAN BARAT
+ORD_0000753,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-11 22:41,COD (Bayar di Tempat),2,0,0,1000 gr,0,17,44.680,17,KAB. MADIUN,JAWA TIMUR
+ORD_0000754,Mangkok Sambal / Saus,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Reguler (Cashless),2025-04-11 23:02,Online Payment,1,0,0,200 gr,0,0,0,11,KAB. BANDUNG,JAWA BARAT
+ORD_0000755,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-11 23:33,Saldo ShopeePay,1,0,0,200 gr,0,14.5,14.649,14.5,KOTA SEMARANG,JAWA TENGAH
+ORD_0000756,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-12 06:00,COD (Bayar di Tempat),2,0,0,400 gr,0,0,0,8,KOTA BEKASI,JAWA BARAT
+ORD_0000757,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 07:26,COD (Bayar di Tempat),1,0,0,500 gr,1,15,19.616,16,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000758,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 08:03,COD (Bayar di Tempat),1,0,0,500 gr,11.5,20,34.800,31.5,KOTA MAKASSAR,SULAWESI SELATAN
+ORD_0000759,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 09:19,SPayLater,1,0,0,500 gr,8,0,27.220,8,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000760,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 09:48,COD (Bayar di Tempat),2,0,0,1000 gr,14.5,20,51.232,34.5,KAB. REJANG LEBONG,BENGKULU
+ORD_0000761,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 10:03,COD (Bayar di Tempat),2,0,0,1000 gr,8.2,25,44.680,33.2,KAB. LAMPUNG TENGAH,LAMPUNG
+ORD_0000762,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-12 10:48,Saldo ShopeePay,2,0,0,1000 gr,0,15,25.900,15,KAB. MAGELANG,JAWA TENGAH
+ORD_0000763,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 11:00,Saldo ShopeePay,1,0,0,100 gr,8,0,18.900,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000764,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 11:47,COD (Bayar di Tempat),1,0,0,1150 gr,0,12.5,27.520,12.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000764,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 11:47,COD (Bayar di Tempat),1,0,0,1150 gr,0,12.5,27.520,12.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000765,Celengan,Selesai,,GrabExpress Sameday,2025-04-12 12:26,Online Payment,1,0,0,500 gr,18,0,37.000,18,KAB. TANGERANG,BANTEN
+ORD_0000766,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,2025-04-12 13:10,Saldo ShopeePay,1,0,0,1500 gr,0,0,0,16.5,KOTA TANGERANG,BANTEN
+ORD_0000766,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,2025-04-12 13:10,Saldo ShopeePay,2,0,0,1500 gr,0,0,0,16.5,KOTA TANGERANG,BANTEN
+ORD_0000766,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,2025-04-12 13:10,Saldo ShopeePay,2,0,0,1500 gr,0,0,0,16.5,KOTA TANGERANG,BANTEN
+ORD_0000766,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Same Day-SPX Sameday,2025-04-12 13:10,Saldo ShopeePay,1,0,0,1500 gr,0,0,0,16.5,KOTA TANGERANG,BANTEN
+ORD_0000767,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-12 13:32,Saldo ShopeePay,1,0,0,500 gr,0,9.5,15.872,9.5,KAB. BEKASI,JAWA BARAT
+ORD_0000768,Rak / Rak Serbaguna,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-12 14:10,SPayLater,1,0,0,2600 gr,0,0,0,51,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000769,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-12 14:23,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,18.576,9.5,KOTA TANGERANG,BANTEN
+ORD_0000770,Toples / Sealware,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 14:28,COD (Bayar di Tempat),1,0,0,150 gr,0,14.5,15.976,14.5,KAB. CIANJUR,JAWA BARAT
+ORD_0000770,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 14:28,COD (Bayar di Tempat),1,0,0,150 gr,0,14.5,15.976,14.5,KAB. CIANJUR,JAWA BARAT
+ORD_0000771,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 14:40,COD (Bayar di Tempat),1,0,0,100 gr,9.5,0,20.760,9.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000772,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 15:41,COD (Bayar di Tempat),2,0,0,400 gr,3,20,36.360,23,KOTA DENPASAR,BALI
+ORD_0000773,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 16:45,COD (Bayar di Tempat),1,0,0,100 gr,0,10,10.880,10,KAB. BANDUNG,JAWA BARAT
+ORD_0000774,Celengan,Selesai,,SPX Hemat,2025-04-12 17:04,COD (Bayar di Tempat),1,0,0,500 gr,2.9,15,20.781,17.9,KAB. BENGKULU SELATAN,BENGKULU
+ORD_0000775,Peralatan Kamar Mandi,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-12 17:09,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,16,KAB. BOJONEGORO,JAWA TIMUR
+ORD_0000776,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 18:28,COD (Bayar di Tempat),1,0,0,500 gr,1,15,19.689,16,KAB. PROBOLINGGO,JAWA TIMUR
+ORD_0000777,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-12 18:43,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,16,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000778,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-12 18:44,COD (Bayar di Tempat),2,0,0,400 gr,0,9.5,11.400,9.5,KAB. BEKASI,JAWA BARAT
+ORD_0000779,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-12 18:52,COD (Bayar di Tempat),1,0,0,1000 gr,0,11,21.800,11,KAB. KARAWANG,JAWA BARAT
+ORD_0000780,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:10,COD (Bayar di Tempat),1,0,0,500 gr,1,15,19.616,16,KAB. SUBANG,JAWA BARAT
+ORD_0000781,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:24,COD (Bayar di Tempat),1,0,0,500 gr,13,0,32.096,13,KAB. SERANG,BANTEN
+ORD_0000782,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:42,COD (Bayar di Tempat),2,0,0,1200 gr,0,34.5,97.720,34.5,KAB. MANDAILING NATAL,SUMATERA UTARA
+ORD_0000782,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:42,COD (Bayar di Tempat),2,0,0,1200 gr,0,34.5,97.720,34.5,KAB. MANDAILING NATAL,SUMATERA UTARA
+ORD_0000782,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:42,COD (Bayar di Tempat),2,0,0,1200 gr,0,34.5,97.720,34.5,KAB. MANDAILING NATAL,SUMATERA UTARA
+ORD_0000783,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 19:57,COD (Bayar di Tempat),1,0,0,4000 gr,78,60,449.000,138,KAB. LOMBOK TENGAH,NUSA TENGGARA BARAT (NTB)
+ORD_0000784,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 21:00,COD (Bayar di Tempat),1,0,0,500 gr,6.1,30,24.920,36.1,KAB. BATANG HARI,JAMBI
+ORD_0000785,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 23:48,COD (Bayar di Tempat),4,0,0,1800 gr,1,30,139.632,31,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0000785,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-12 23:48,COD (Bayar di Tempat),5,0,0,1800 gr,1,30,139.632,31,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0000786,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 00:08,COD (Bayar di Tempat),2,0,0,1000 gr,0,10,36.152,10,KAB. TANGERANG,BANTEN
+ORD_0000787,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 00:31,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000788,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 06:25,COD (Bayar di Tempat),1,0,0,100 gr,11,5,20.800,16,KAB. JEPARA,JAWA TENGAH
+ORD_0000789,Perlengkapan Packing,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-13 06:30,Saldo ShopeePay,1,0,0,6120 gr,0,0,0,67.2,KAB. MALANG,JAWA TIMUR
+ORD_0000789,Perlengkapan Packing,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-13 06:30,Saldo ShopeePay,2,0,0,6120 gr,0,0,0,67.2,KAB. MALANG,JAWA TIMUR
+ORD_0000789,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-13 06:30,Saldo ShopeePay,1,0,0,6120 gr,0,0,0,67.2,KAB. MALANG,JAWA TIMUR
+ORD_0000789,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-13 06:30,Saldo ShopeePay,1,0,0,6120 gr,0,0,0,67.2,KAB. MALANG,JAWA TIMUR
+ORD_0000790,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 07:23,SPayLater,1,0,0,600 gr,0,8,56.550,8,KAB. BOGOR,JAWA BARAT
+ORD_0000791,Botol / Gelas / Mug,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 08:17,Saldo ShopeePay,1,0,0,220 gr,0,9.5,17.700,9.5,KOTA TANGERANG,BANTEN
+ORD_0000791,Piring,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 08:17,Saldo ShopeePay,1,0,0,220 gr,0,9.5,17.700,9.5,KOTA TANGERANG,BANTEN
+ORD_0000792,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 09:28,Online Payment,1,1,0,1000 gr,0,16,17.600,16,KAB. PASURUAN,JAWA TIMUR
+ORD_0000793,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 09:29,COD (Bayar di Tempat),1,0,0,500 gr,0,13,18.576,13,KAB. SUKABUMI,JAWA BARAT
+ORD_0000794,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 09:47,Saldo ShopeePay,1,0,0,500 gr,0,8,17.770,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000795,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 10:26,Online Payment,2,0,0,200 gr,0,9.5,20.000,9.5,KOTA TANGERANG,BANTEN
+ORD_0000796,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 10:52,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BOGOR,JAWA BARAT
+ORD_0000797,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-13 11:38,COD (Bayar di Tempat),5,0,0,1000 gr,0,14.7,79.000,14.7,KAB. LAMPUNG TENGAH,LAMPUNG
+ORD_0000798,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 11:50,COD (Bayar di Tempat),1,0,0,200 gr,0,17,17.120,17,KAB. DEMAK,JAWA TENGAH
+ORD_0000799,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 12:09,Saldo ShopeePay,1,0,0,500 gr,0,8,17.488,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000800,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-13 12:19,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000801,Botol / Gelas / Mug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 12:22,COD (Bayar di Tempat),1,0,0,100 gr,8,0,14.312,8,KAB. TANGERANG,BANTEN
+ORD_0000802,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 13:11,COD (Bayar di Tempat),1,0,0,100 gr,3,5,14.000,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000803,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 13:21,Online Payment,1,0,0,1500 gr,0,18,63.000,18,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000803,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 13:21,Online Payment,1,0,0,1500 gr,0,18,63.000,18,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000803,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 13:21,Online Payment,1,0,0,1500 gr,0,18,63.000,18,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000804,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 13:36,COD (Bayar di Tempat),2,0,0,400 gr,6.2,25,39.688,31.2,KAB. BONE BOLANGO,GORONTALO
+ORD_0000805,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 14:19,Saldo ShopeePay,1,0,0,500 gr,0,8,22.900,8,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000806,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-13 14:50,COD (Bayar di Tempat),1,0,0,8000 gr,0,0,0,128,KAB. SUKOHARJO,JAWA TENGAH
+ORD_0000807,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 15:52,COD (Bayar di Tempat),2,0,0,400 gr,18.5,20,52.480,38.5,KAB. LUWU TIMUR,SULAWESI SELATAN
+ORD_0000808,Pisau / Alat Potong,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 16:14,Saldo ShopeePay,1,0,0,300 gr,0,10,35.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000809,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 17:13,SPayLater,3,0,0,1500 gr,0,16,47.157,16,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000810,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 17:24,Saldo ShopeePay,1,0,0,1000 gr,0,10,42.900,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000810,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 17:24,Saldo ShopeePay,1,0,0,1000 gr,0,10,42.900,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000811,Mangkok,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-13 17:25,SPayLater,1,0,0,300 gr,0,0,0,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000812,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 17:32,COD (Bayar di Tempat),1,0,0,500 gr,0,8,23.766,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000813,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 18:00,Online Payment,1,0,0,1900 gr,0,14.4,17.500,14.4,KAB. TANGERANG,BANTEN
+ORD_0000813,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 18:00,Online Payment,1,0,0,1900 gr,0,14.4,17.500,14.4,KAB. TANGERANG,BANTEN
+ORD_0000814,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 18:25,Saldo ShopeePay,1,0,0,500 gr,0,9.5,17.900,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000815,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-13 18:50,COD (Bayar di Tempat),1,0,0,500 gr,3.5,30,22.320,33.5,KAB. MAROS,SULAWESI SELATAN
+ORD_0000816,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-13 19:10,COD (Bayar di Tempat),2,0,0,400 gr,0,17,33.240,17,KAB. DEMAK,JAWA TENGAH
+ORD_0000817,Perlengkapan Packing,Selesai,,SPX Standard,2025-04-13 20:23,SPayLater,1,0,0,1100 gr,0,5.4,42.506,5.4,KOTA SERANG,BANTEN
+ORD_0000817,Celengan,Selesai,,SPX Standard,2025-04-13 20:23,SPayLater,1,0,0,1100 gr,0,5.4,42.506,5.4,KOTA SERANG,BANTEN
+ORD_0000817,Celengan,Selesai,,SPX Standard,2025-04-13 20:23,SPayLater,1,0,0,1100 gr,0,5.4,42.506,5.4,KOTA SERANG,BANTEN
+ORD_0000818,Plastik / Wadah Plastik,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-13 20:36,COD (Bayar di Tempat),1,0,0,1000 gr,0,0,0,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000819,Celengan,Selesai,,SPX Hemat,2025-04-13 23:56,COD (Bayar di Tempat),1,0,0,500 gr,0,13.8,18.147,13.8,KAB. BANYUASIN,SUMATERA SELATAN
+ORD_0000820,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-14 01:22,Online Payment,1,0,0,1200 gr,0,14.3,44.700,14.3,KAB. OGAN KOMERING ULU TIMUR,SUMATERA SELATAN
+ORD_0000820,Botol / Gelas / Mug,Selesai,,SPX Hemat,2025-04-14 01:22,Online Payment,2,0,0,1200 gr,0,14.3,44.700,14.3,KAB. OGAN KOMERING ULU TIMUR,SUMATERA SELATAN
+ORD_0000820,Botol / Gelas / Mug,Selesai,,SPX Hemat,2025-04-14 01:22,Online Payment,2,0,0,1200 gr,0,14.3,44.700,14.3,KAB. OGAN KOMERING ULU TIMUR,SUMATERA SELATAN
+ORD_0000820,Keranjang,Selesai,,SPX Hemat,2025-04-14 01:22,Online Payment,1,0,0,1200 gr,0,14.3,44.700,14.3,KAB. OGAN KOMERING ULU TIMUR,SUMATERA SELATAN
+ORD_0000821,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000821,Spatula,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000821,Sapu / Pembersih Lantai,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000821,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000821,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000821,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 04:03,COD (Bayar di Tempat),1,0,0,1690 gr,0,42,37.400,42,KOTA PADANG,SUMATERA BARAT
+ORD_0000822,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 05:19,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,17.749,9.5,KOTA TANGERANG,BANTEN
+ORD_0000823,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 05:30,COD (Bayar di Tempat),2,0,0,400 gr,0,17,32.200,17,KAB. KEDIRI,JAWA TIMUR
+ORD_0000824,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 07:04,Saldo ShopeePay,4,0,0,2000 gr,0,16.2,69.500,16.2,KOTA SUKABUMI,JAWA BARAT
+ORD_0000825,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 07:20,Online Payment,2,0,0,1000 gr,0,10,35.800,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000826,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Menemukan yang lebih murah,Hemat Kargo,2025-04-14 07:47,Online Payment,1,0,0,100 gr,0,0,0,9,KAB. BANDUNG,JAWA BARAT
+ORD_0000827,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 08:09,SPayLater,1,0,0,200 gr,0,8,16.655,8,KAB. BEKASI,JAWA BARAT
+ORD_0000828,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 08:10,COD (Bayar di Tempat),1,0,0,2000 gr,1,15,17.160,16,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000829,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-14 09:24,COD (Bayar di Tempat),3,0,0,1800 gr,0,0,0,22.5,KAB. CIREBON,JAWA BARAT
+ORD_0000830,Teko / Jug,Batal,Dibatalkan oleh Penjual. Alasan: Produk habis,JNE Reguler,2025-04-14 09:34,Saldo ShopeePay,1,0,0,1000 gr,0,0,0,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000831,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 09:38,SeaBank Bayar Instan,1,0,0,100 gr,3,5,13.000,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000832,Seal / Baut / Roof,Selesai,,Kargo-J&T Cargo,2025-04-14 10:00,Online Payment,1,0,0,12000 gr,0,62.901,1.360.000,62.901,KOTA MATARAM,NUSA TENGGARA BARAT (NTB)
+ORD_0000833,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 10:06,COD (Bayar di Tempat),3,0,0,600 gr,0,8,49.360,8,KOTA TANGERANG,BANTEN
+ORD_0000834,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 10:13,Saldo ShopeePay,1,0,0,2600 gr,4.5,15,20.400,19.5,KOTA SERANG,BANTEN
+ORD_0000835,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-14 10:31,COD (Bayar di Tempat),2,0,0,400 gr,0,0,0,8,KOTA DEPOK,JAWA BARAT
+ORD_0000836,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 10:41,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000837,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 10:46,Saldo ShopeePay,2,0,0,8000 gr,62.3,40,784.200,102.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0000838,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-14 10:47,COD (Bayar di Tempat),1,0,0,400 gr,0,8,27.000,8,KAB. INDRAMAYU,JAWA BARAT
+ORD_0000838,Botol / Gelas / Mug,Selesai,,SPX Hemat,2025-04-14 10:47,COD (Bayar di Tempat),1,0,0,400 gr,0,8,27.000,8,KAB. INDRAMAYU,JAWA BARAT
+ORD_0000839,Celengan,Selesai,,SPX Hemat,2025-04-14 11:01,COD (Bayar di Tempat),1,0,0,500 gr,0,14.7,19.200,14.7,KAB. LEBONG,BENGKULU
+ORD_0000840,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 11:26,SPayLater,1,0,0,2400 gr,0,20.8,13.928,20.8,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000841,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 11:48,COD (Bayar di Tempat),1,0,0,500 gr,0,8,22.840,8,KOTA TANGERANG,BANTEN
+ORD_0000842,Celengan,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-14 12:02,Online Payment,1,0,0,900 gr,0,10,30.565,10,KAB. BEKASI,JAWA BARAT
+ORD_0000842,Keranjang,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-14 12:02,Online Payment,1,0,0,900 gr,0,10,30.565,10,KAB. BEKASI,JAWA BARAT
+ORD_0000843,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 12:08,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.120,8,KAB. TANGERANG,BANTEN
+ORD_0000844,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-14 12:18,Online Payment,1,0,0,100 gr,4.9,5,14.658,9.9,KAB. SIDOARJO,JAWA TIMUR
+ORD_0000845,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 12:38,Saldo ShopeePay,2,0,0,240 gr,0,15.5,15.500,15.5,KAB. CIREBON,JAWA BARAT
+ORD_0000846,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-14 12:45,COD (Bayar di Tempat),11,0,0,3300 gr,0,0,0,20.8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000847,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 12:47,SPayLater,1,0,0,200 gr,1,15,17.160,16,KAB. DEMAK,JAWA TENGAH
+ORD_0000848,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 12:53,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,14.520,8,KAB. BOGOR,JAWA BARAT
+ORD_0000849,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 13:12,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BOGOR,JAWA BARAT
+ORD_0000850,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 13:19,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,42.600,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000850,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 13:19,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,42.600,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000851,Gantungan Baju / Hanger,Selesai,,Same Day-SPX Sameday,2025-04-14 13:46,Saldo ShopeePay,3,0,0,1500 gr,0,42.5,86.900,42.5,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000852,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Reguler (Cashless),2025-04-14 13:52,Saldo ShopeePay,1,0,0,500 gr,0,0,0,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0000853,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-14 14:47,COD (Bayar di Tempat),2,0,0,400 gr,0,0,0,15.5,KAB. KEDIRI,JAWA TIMUR
+ORD_0000854,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 15:45,Online Payment,1,0,0,500 gr,0,8,17.430,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000855,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 15:55,Saldo ShopeePay,1,0,0,300 gr,0,10,19.566,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000855,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 15:55,Saldo ShopeePay,2,1,0,300 gr,0,10,19.566,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000856,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-14 16:06,Online Payment,2,0,0,200 gr,0,6.5,18.846,6.5,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000857,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 17:10,COD (Bayar di Tempat),1,0,0,300 gr,4.1,30,23.464,34.1,KAB. TANAH LAUT,KALIMANTAN SELATAN
+ORD_0000858,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 17:20,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. TANGERANG,BANTEN
+ORD_0000859,Aksesoris Pintu,Selesai,,SPX Standard,2025-04-14 17:31,Online Payment,1,0,0,100 gr,1.7,5,11.374,6.7,KAB. KARAWANG,JAWA BARAT
+ORD_0000860,Celengan,Selesai,,SPX Hemat,2025-04-14 19:23,COD (Bayar di Tempat),1,0,0,500 gr,0,11,18.576,11,KOTA PRABUMULIH,SUMATERA SELATAN
+ORD_0000861,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 19:55,COD (Bayar di Tempat),1,0,0,500 gr,0,7.5,18.576,7.5,KOTA SERANG,BANTEN
+ORD_0000862,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 20:31,COD (Bayar di Tempat),1,0,0,1100 gr,0,17,40.416,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000862,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 20:31,COD (Bayar di Tempat),1,0,0,1100 gr,0,17,40.416,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000862,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 20:31,COD (Bayar di Tempat),1,0,0,1100 gr,0,17,40.416,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0000863,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-14 21:10,COD (Bayar di Tempat),1,0,0,200 gr,0,14.5,16.600,14.5,KAB. OGAN KOMERING ILIR,SUMATERA SELATAN
+ORD_0000864,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-14 21:47,COD (Bayar di Tempat),3,0,0,1500 gr,17,25,71.408,42,KOTA PEKANBARU,RIAU
+ORD_0000865,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-14 21:52,Online Payment,1,0,0,1700 gr,0,20,8.349,20,KAB. TANGERANG,BANTEN
+ORD_0000866,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 00:27,Online Payment,1,0,0,200 gr,12.3,20,29.800,32.3,KAB. LAMPUNG TIMUR,LAMPUNG
+ORD_0000867,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 00:30,COD (Bayar di Tempat),2,0,0,400 gr,16.5,20,50.400,36.5,KAB. ROKAN HILIR,RIAU
+ORD_0000868,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 01:17,SPayLater,1,0,0,500 gr,0,8,18.069,8,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000869,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 03:52,COD (Bayar di Tempat),1,0,0,500 gr,0,13,15.276,13,KOTA CIMAHI,JAWA BARAT
+ORD_0000870,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 05:28,COD (Bayar di Tempat),4,0,0,800 gr,0,10,65.480,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000871,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 05:51,COD (Bayar di Tempat),1,0,0,1300 gr,8,25,49.296,33,KOTA BATAM,KEPULAUAN RIAU
+ORD_0000871,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 05:51,COD (Bayar di Tempat),1,0,0,1300 gr,8,25,49.296,33,KOTA BATAM,KEPULAUAN RIAU
+ORD_0000871,Mangkok,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 05:51,COD (Bayar di Tempat),3,0,0,1300 gr,8,25,49.296,33,KOTA BATAM,KEPULAUAN RIAU
+ORD_0000872,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 06:56,Saldo ShopeePay,1,0,0,900 gr,0,10,27.700,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000872,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 06:56,Saldo ShopeePay,1,0,0,900 gr,0,10,27.700,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000873,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 07:56,COD (Bayar di Tempat),1,0,0,1700 gr,12,20,81.730,32,KAB. GRESIK,JAWA TIMUR
+ORD_0000874,Gantungan Baju / Hanger,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 08:24,Saldo ShopeePay,1,0,0,500 gr,0,37,17.400,37,KOTA PONTIANAK,KALIMANTAN BARAT
+ORD_0000875,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 10:17,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.680,10,KOTA BANDUNG,JAWA BARAT
+ORD_0000876,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 10:25,COD (Bayar di Tempat),1,0,0,100 gr,8,0,19.200,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000877,Perlengkapan Packing,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-15 10:26,Saldo ShopeePay,2,0,0,2000 gr,0,18,90.693,18,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000878,Rak / Rak Serbaguna,Selesai,,SPX Hemat,2025-04-15 10:44,COD (Bayar di Tempat),1,0,0,1700 gr,0,27.4,64.050,27.4,KAB. MUSI RAWAS,SUMATERA SELATAN
+ORD_0000879,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 10:53,SPayLater,5,0,0,500 gr,0,8,83.500,8,KOTA SUKABUMI,JAWA BARAT
+ORD_0000880,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 11:28,COD (Bayar di Tempat),1,0,0,500 gr,0,15,15.061,15,KAB. LEBAK,BANTEN
+ORD_0000881,Aksesoris Pintu,Selesai,,JNE Reguler,2025-04-15 11:37,Saldo ShopeePay,2,0,0,160 gr,0,10,8.193,10,KOTA TANGERANG,BANTEN
+ORD_0000882,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 11:42,COD (Bayar di Tempat),4,0,0,800 gr,6,30,64.440,36,KAB. DELI SERDANG,SUMATERA UTARA
+ORD_0000883,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 12:21,Online Payment,1,0,0,500 gr,13,0,28.520,13,KAB. LEBAK,BANTEN
+ORD_0000884,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 12:29,COD (Bayar di Tempat),1,0,0,1000 gr,0,13,17.328,13,KAB. PURWAKARTA,JAWA BARAT
+ORD_0000885,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 12:29,Saldo ShopeePay,1,0,0,200 gr,0,8,13.000,8,KOTA TANGERANG,BANTEN
+ORD_0000886,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 13:01,Saldo ShopeePay,1,0,0,1000 gr,1,15,15.900,16,KOTA KEDIRI,JAWA TIMUR
+ORD_0000887,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 14:49,COD (Bayar di Tempat),1,0,0,300 gr,0,9.5,12.776,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000888,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 15:31,Kartu Kredit/Debit,2,0,0,600 gr,0,10,19.000,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0000889,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 15:53,COD (Bayar di Tempat),1,0,0,500 gr,0,8,22.840,8,KAB. BEKASI,JAWA BARAT
+ORD_0000890,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 16:11,Online Payment,1,0,0,500 gr,0,10,23.000,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000891,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 17:14,COD (Bayar di Tempat),1,0,0,200 gr,0,23,17.120,23,KOTA MEDAN,SUMATERA UTARA
+ORD_0000892,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 17:57,Online Payment,1,0,0,1000 gr,0,8,36.900,8,KAB. BOGOR,JAWA BARAT
+ORD_0000892,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 17:57,Online Payment,1,0,0,1000 gr,0,8,36.900,8,KAB. BOGOR,JAWA BARAT
+ORD_0000893,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 18:06,COD (Bayar di Tempat),2,0,0,550 gr,14.5,20,57.160,34.5,KAB. OGAN KOMERING ULU SELATAN,SUMATERA SELATAN
+ORD_0000893,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 18:06,COD (Bayar di Tempat),1,0,0,550 gr,14.5,20,57.160,34.5,KAB. OGAN KOMERING ULU SELATAN,SUMATERA SELATAN
+ORD_0000894,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 18:21,Online Payment,1,0,0,500 gr,0,12,19.000,12,KAB. SUKABUMI,JAWA BARAT
+ORD_0000895,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 19:15,Online Payment,1,0,0,100 gr,3,5,13.500,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000896,Seal / Baut / Roof,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 19:20,COD (Bayar di Tempat),8,0,0,800 gr,0,17,143.688,17,KAB. PATI,JAWA TENGAH
+ORD_0000897,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 19:52,COD (Bayar di Tempat),1,0,0,100 gr,3,5,14.000,8,KAB. TANGERANG,BANTEN
+ORD_0000898,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 20:14,COD (Bayar di Tempat),2,0,0,800 gr,0,39,49.880,39,KAB. LAMPUNG TIMUR,LAMPUNG
+ORD_0000898,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 20:14,COD (Bayar di Tempat),2,0,0,800 gr,0,39,49.880,39,KAB. LAMPUNG TIMUR,LAMPUNG
+ORD_0000899,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 20:31,SPayLater,1,0,0,1200 gr,0,10,44.503,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000899,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 20:31,SPayLater,1,0,0,1200 gr,0,10,44.503,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000899,Botol / Gelas / Mug,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-15 20:31,SPayLater,1,0,0,1200 gr,0,10,44.503,10,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000900,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 20:36,COD (Bayar di Tempat),1,0,0,200 gr,1,15,17.640,16,KAB. BONDOWOSO,JAWA TIMUR
+ORD_0000901,Stempel / Alat Kantor,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 21:41,Online Payment,1,1,0,50 gr,0,0,0,12,KAB. SUKABUMI,JAWA BARAT
+ORD_0000902,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-15 23:08,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BOGOR,JAWA BARAT
+ORD_0000903,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 05:01,COD (Bayar di Tempat),1,0,0,500 gr,0,12.5,18.576,12.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000904,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 07:03,COD (Bayar di Tempat),3,0,0,600 gr,0,17,49.360,17,KAB. JEPARA,JAWA TENGAH
+ORD_0000905,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 07:04,Online Payment,1,0,0,500 gr,0,13,17.790,13,KOTA BANDUNG,JAWA BARAT
+ORD_0000906,Seal / Baut / Roof,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-16 07:13,SPayLater,8,0,0,800 gr,0,0,0,8,KOTA DEPOK,JAWA BARAT
+ORD_0000907,Seal / Baut / Roof,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,2025-04-16 07:14,Online Payment,2,0,0,8000 gr,0,0,0,59.4,KOTA SUKABUMI,JAWA BARAT
+ORD_0000908,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 07:43,Saldo ShopeePay,1,0,0,630 gr,0,8,35.682,8,KAB. BEKASI,JAWA BARAT
+ORD_0000908,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 07:43,Saldo ShopeePay,1,0,0,630 gr,0,8,35.682,8,KAB. BEKASI,JAWA BARAT
+ORD_0000908,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 07:43,Saldo ShopeePay,1,0,0,630 gr,0,8,35.682,8,KAB. BEKASI,JAWA BARAT
+ORD_0000909,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-16 08:26,SPayLater,1,0,0,400 gr,0,0,0,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000910,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 09:52,Online Payment,1,0,0,400 gr,0,10,14.000,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000911,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 10:38,Saldo ShopeePay,1,0,0,200 gr,0,9.5,14.653,9.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000912,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 10:45,COD (Bayar di Tempat),1,0,0,1000 gr,8,0,30.120,8,KAB. BOGOR,JAWA BARAT
+ORD_0000913,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 10:48,Saldo ShopeePay,1,0,0,500 gr,0,8,18.800,8,KAB. BOGOR,JAWA BARAT
+ORD_0000914,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 11:09,COD (Bayar di Tempat),1,0,0,500 gr,0,9,18.576,9,KOTA SUKABUMI,JAWA BARAT
+ORD_0000915,Celengan,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-16 11:20,Saldo ShopeePay,1,0,0,500 gr,0,10,17.900,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000916,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 11:26,Saldo ShopeePay,1,0,0,180 gr,0,11.5,15.880,11.5,KOTA TASIKMALAYA,JAWA BARAT
+ORD_0000916,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 11:26,Saldo ShopeePay,1,0,0,180 gr,0,11.5,15.880,11.5,KOTA TASIKMALAYA,JAWA BARAT
+ORD_0000917,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-16 11:41,Saldo ShopeePay,2,0,0,400 gr,0,0,0,28,KAB. BADUNG,BALI
+ORD_0000918,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-16 11:41,Saldo ShopeePay,2,0,0,400 gr,0,0,0,28,KAB. BADUNG,BALI
+ORD_0000919,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-16 11:48,SPayLater,1,0,0,100 gr,1.7,5,11.807,6.7,KAB. BANDUNG,JAWA BARAT
+ORD_0000920,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 12:51,Saldo ShopeePay,1,0,0,500 gr,0,8,17.770,8,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000921,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-16 12:55,Online Payment,1,0,0,1000 gr,0,0,0,16,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000921,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-16 12:55,Online Payment,1,0,0,1000 gr,0,0,0,16,KAB. LAMONGAN,JAWA TIMUR
+ORD_0000922,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 13:29,Saldo ShopeePay,1,0,0,500 gr,0,8,20.300,8,KOTA BEKASI,JAWA BARAT
+ORD_0000923,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 13:56,Saldo ShopeePay,1,0,0,500 gr,2,15,16.650,17,KAB. SITUBONDO,JAWA TIMUR
+ORD_0000924,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 14:27,Saldo ShopeePay,1,0,0,100 gr,3,5,11.984,8,KAB. TANGERANG,BANTEN
+ORD_0000925,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 14:31,COD (Bayar di Tempat),1,0,0,400 gr,0,13,13.480,13,KAB. SERANG,BANTEN
+ORD_0000926,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 14:31,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,24.920,9.5,KAB. TANGERANG,BANTEN
+ORD_0000927,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 15:14,COD (Bayar di Tempat),1,0,0,400 gr,0,17,33.240,17,KAB. PURWOREJO,JAWA TENGAH
+ORD_0000927,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 15:14,COD (Bayar di Tempat),1,0,0,400 gr,0,17,33.240,17,KAB. PURWOREJO,JAWA TENGAH
+ORD_0000928,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 16:08,SeaBank Bayar Instan,1,0,0,110 gr,8,0,20.500,8,KAB. BOGOR,JAWA BARAT
+ORD_0000928,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 16:08,SeaBank Bayar Instan,1,0,0,110 gr,8,0,20.500,8,KAB. BOGOR,JAWA BARAT
+ORD_0000929,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 16:10,Saldo ShopeePay,1,0,0,110 gr,0,8,13.000,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000929,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 16:10,Saldo ShopeePay,1,0,0,110 gr,0,8,13.000,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000930,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 17:02,COD (Bayar di Tempat),1,0,0,500 gr,8,0,26.896,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000931,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 18:54,COD (Bayar di Tempat),1,0,0,500 gr,1,15,19.616,16,KAB. MAJALENGKA,JAWA BARAT
+ORD_0000932,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 19:37,COD (Bayar di Tempat),1,0,0,500 gr,1,15,23.880,16,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000933,Botol / Gelas / Mug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 20:02,COD (Bayar di Tempat),2,0,0,400 gr,33.2,0,52.168,33.2,KAB. LAMPUNG TENGAH,LAMPUNG
+ORD_0000934,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 20:57,COD (Bayar di Tempat),1,0,0,200 gr,0,10,17.120,10,KOTA BANDUNG,JAWA BARAT
+ORD_0000935,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-16 21:14,COD (Bayar di Tempat),2,0,0,1000 gr,0,16,36.152,16,KAB. SERANG,BANTEN
+ORD_0000936,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-16 21:24,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.120,8,KAB. BOGOR,JAWA BARAT
+ORD_0000937,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-16 23:03,Online Payment,1,0,0,100 gr,0,12.6,10.500,12.6,KAB. PRINGSEWU,LAMPUNG
+ORD_0000938,Tempat Nasi,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-17 00:05,COD (Bayar di Tempat),2,0,0,2000 gr,0,0,0,14.4,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000939,Baskom / Mangkok Besar,Selesai,,JNE Reguler,2025-04-17 01:37,Saldo ShopeePay,1,0,0,750 gr,0,10,13.666,10,KOTA DEPOK,JAWA BARAT
+ORD_0000940,Aksesoris Pintu,Selesai,,Same Day-SPX Sameday,2025-04-17 05:50,Saldo ShopeePay,2,0,0,200 gr,17.5,0,37.400,17.5,KOTA TANGERANG,BANTEN
+ORD_0000941,Pengolah Bumbu / Sayur,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 06:00,COD (Bayar di Tempat),1,0,0,150 gr,0,16,25.000,16,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000942,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-17 06:33,SPayLater,2,0,0,160 gr,0,0,0,8,KAB. BEKASI,JAWA BARAT
+ORD_0000943,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-17 07:53,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000944,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 09:10,COD (Bayar di Tempat),1,0,0,650 gr,0,17,23.880,17,KOTA KEDIRI,JAWA TIMUR
+ORD_0000945,Other,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000945,Peralatan Makan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000945,Other,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000945,Pisau / Alat Potong,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000945,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000945,Peralatan Makan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,GoSend Same Day,2025-04-17 09:36,Saldo ShopeePay,1,0,0,3320 gr,0,0,0,23.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000946,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 09:39,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.680,8,KAB. BOGOR,JAWA BARAT
+ORD_0000947,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 09:53,COD (Bayar di Tempat),1,0,0,250 gr,0,9.5,11.920,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0000948,Toples / Sealware,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 10:02,COD (Bayar di Tempat),1,0,0,350 gr,0,10.5,14.468,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0000949,Tempat Nasi,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-17 10:33,COD (Bayar di Tempat),1,0,0,800 gr,0,0,0,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000950,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 11:45,Saldo ShopeePay,1,0,0,400 gr,0,8,13.900,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000951,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 12:10,Saldo ShopeePay,1,0,0,4000 gr,0,36,361.900,36,KAB. BANDUNG,JAWA BARAT
+ORD_0000952,Celengan,Selesai,,Same Day-SPX Sameday,2025-04-17 13:32,Saldo ShopeePay,1,0,0,500 gr,0,17.5,18.641,17.5,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0000953,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 13:42,Saldo ShopeePay,1,0,0,120 gr,0,9.5,14.302,9.5,KOTA TANGERANG,BANTEN
+ORD_0000953,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 13:42,Saldo ShopeePay,2,0,0,120 gr,0,9.5,14.302,9.5,KOTA TANGERANG,BANTEN
+ORD_0000954,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 15:01,COD (Bayar di Tempat),1,0,0,200 gr,0,17,17.120,17,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0000955,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 17:19,SPayLater,1,0,0,500 gr,0,14.5,18.069,14.5,KAB. CIANJUR,JAWA BARAT
+ORD_0000956,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 17:55,Saldo ShopeePay,1,0,0,1000 gr,0,8,35.700,8,KAB. BOGOR,JAWA BARAT
+ORD_0000956,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 17:55,Saldo ShopeePay,1,0,0,1000 gr,0,8,35.700,8,KAB. BOGOR,JAWA BARAT
+ORD_0000957,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 18:20,COD (Bayar di Tempat),2,0,0,60 gr,0,17,11.400,17,KAB. PURWAKARTA,JAWA BARAT
+ORD_0000958,Botol / Gelas / Mug,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,SPX Hemat,2025-04-17 18:21,COD (Bayar di Tempat),6,0,0,900 gr,0,0,0,10,KAB. MUSI BANYUASIN,SUMATERA SELATAN
+ORD_0000959,Mangkok Sambal / Saus,Selesai,,Same Day-SPX Sameday,2025-04-17 18:34,Online Payment,8,0,0,1600 gr,0,31.5,102.000,31.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0000960,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 18:37,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.040,8,KAB. TANGERANG,BANTEN
+ORD_0000961,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 19:17,COD (Bayar di Tempat),1,0,0,200 gr,16,5,22.840,21,KOTA PADANG,SUMATERA BARAT
+ORD_0000962,Piring,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-17 20:11,COD (Bayar di Tempat),1,0,0,120 gr,0,0,0,8,KOTA BOGOR,JAWA BARAT
+ORD_0000963,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 20:18,Saldo ShopeePay,1,0,0,400 gr,0,8,31.900,8,KOTA DEPOK,JAWA BARAT
+ORD_0000963,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 20:18,Saldo ShopeePay,1,0,0,400 gr,0,8,31.900,8,KOTA DEPOK,JAWA BARAT
+ORD_0000964,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 21:54,COD (Bayar di Tempat),1,0,0,500 gr,5,15,23.880,20,KOTA JAMBI,JAMBI
+ORD_0000965,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-17 22:10,COD (Bayar di Tempat),1,0,0,200 gr,0,17,15.040,17,KAB. INDRAMAYU,JAWA BARAT
+ORD_0000966,Tempat Nasi,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-17 22:47,COD (Bayar di Tempat),1,0,0,1000 gr,0,0,0,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0000967,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-17 23:00,COD (Bayar di Tempat),2,0,0,400 gr,0,13,33.240,13,KAB. SERANG,BANTEN
+ORD_0000968,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 06:42,SeaBank Bayar Instan,1,0,0,1260 gr,0,10,36.400,10,KOTA TANGERANG,BANTEN
+ORD_0000968,Pisau / Alat Potong,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 06:42,SeaBank Bayar Instan,1,0,0,1260 gr,0,10,36.400,10,KOTA TANGERANG,BANTEN
+ORD_0000968,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 06:42,SeaBank Bayar Instan,1,0,0,1260 gr,0,10,36.400,10,KOTA TANGERANG,BANTEN
+ORD_0000969,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Reguler (Cashless)-JNE Reguler,2025-04-18 09:55,SPayLater,2,0,0,1000 gr,0,0,0,17,KAB. SRAGEN,JAWA TENGAH
+ORD_0000969,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Reguler (Cashless)-JNE Reguler,2025-04-18 09:55,SPayLater,1,0,0,1000 gr,0,0,0,17,KAB. SRAGEN,JAWA TENGAH
+ORD_0000969,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Reguler (Cashless)-JNE Reguler,2025-04-18 09:55,SPayLater,2,0,0,1000 gr,0,0,0,17,KAB. SRAGEN,JAWA TENGAH
+ORD_0000970,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-18 09:58,SPayLater,2,0,0,1000 gr,0,17,79.275,17,KAB. KARANGANYAR,JAWA TENGAH
+ORD_0000970,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-18 09:58,SPayLater,1,0,0,1000 gr,0,17,79.275,17,KAB. KARANGANYAR,JAWA TENGAH
+ORD_0000970,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-18 09:58,SPayLater,2,0,0,1000 gr,0,17,79.275,17,KAB. KARANGANYAR,JAWA TENGAH
+ORD_0000971,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 10:10,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA DEPOK,JAWA BARAT
+ORD_0000972,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 11:48,COD (Bayar di Tempat),1,0,0,500 gr,0,21,18.576,21,KOTA PADANG,SUMATERA BARAT
+ORD_0000973,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 12:11,COD (Bayar di Tempat),1,0,0,1400 gr,0,18,37.920,18,KAB. BOGOR,JAWA BARAT
+ORD_0000974,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 12:56,SPayLater,3,0,0,1200 gr,0,19,38.421,19,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0000975,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-18 13:35,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,17,KAB. SUMEDANG,JAWA BARAT
+ORD_0000976,Lunch Box / Rantang,Batal,Dibatalkan oleh Pembeli. Alasan: Penjual tidak responsif terhadap pertanyaan Pembeli,Reguler (Cashless)-SPX Standard,2025-04-18 14:28,COD (Bayar di Tempat),1,0,0,1200 gr,0,0,0,40,KOTA GUNUNGSITOLI,SUMATERA UTARA
+ORD_0000977,Tempat Nasi,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 15:29,COD (Bayar di Tempat),2,0,0,2000 gr,16,0,44.680,16,KAB. BREBES,JAWA TENGAH
+ORD_0000978,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 15:30,COD (Bayar di Tempat),2,0,0,1400 gr,32,0,87.320,32,KAB. BREBES,JAWA TENGAH
+ORD_0000979,Teko / Jug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 16:44,Online Payment,1,0,0,1000 gr,0,8,121.301,8,KAB. BOGOR,JAWA BARAT
+ORD_0000980,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 17:48,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BEKASI,JAWA BARAT
+ORD_0000981,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 18:34,COD (Bayar di Tempat),1,0,0,750 gr,12.5,0,46.901,12.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000982,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-18 20:01,Online Payment,1,0,0,500 gr,0,14,19.400,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000983,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 20:07,COD (Bayar di Tempat),1,0,0,120 gr,8,0,17.640,8,KOTA BOGOR,JAWA BARAT
+ORD_0000984,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 20:28,COD (Bayar di Tempat),1,0,0,650 gr,19.5,15,47.280,34.5,KAB. KUTAI KARTANEGARA,KALIMANTAN TIMUR
+ORD_0000985,Tempat Nasi,Selesai,,SPX Hemat,2025-04-18 20:41,Saldo ShopeePay,2,0,0,2000 gr,3.7,15,30.600,18.7,KOTA PEKANBARU,RIAU
+ORD_0000986,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 20:49,COD (Bayar di Tempat),1,0,0,200 gr,0,15,16.600,15,KAB. MAGELANG,JAWA TENGAH
+ORD_0000987,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 21:27,COD (Bayar di Tempat),1,0,0,500 gr,31.2,0,50.993,31.2,KAB. GORONTALO,GORONTALO
+ORD_0000988,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-18 22:32,COD (Bayar di Tempat),1,0,0,100 gr,0,0,0,8,KOTA BEKASI,JAWA BARAT
+ORD_0000989,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-18 22:53,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KOTA BEKASI,JAWA BARAT
+ORD_0000990,Gantungan Baju / Hanger,Selesai,,Same Day-SPX Sameday,2025-04-18 23:19,Saldo ShopeePay,2,0,0,1000 gr,0,17.5,56.900,17.5,KOTA TANGERANG,BANTEN
+ORD_0000991,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 02:31,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.120,8,KAB. BEKASI,JAWA BARAT
+ORD_0000992,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-19 05:48,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,18.576,9.5,KAB. TANGERANG,BANTEN
+ORD_0000993,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 06:32,COD (Bayar di Tempat),1,0,0,200 gr,68.5,0,88.360,68.5,KAB. SUMBA TIMUR,NUSA TENGGARA TIMUR (NTT)
+ORD_0000994,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-19 08:08,COD (Bayar di Tempat),2,0,0,400 gr,0,14,33.240,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0000995,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 08:29,Saldo ShopeePay,1,0,0,100 gr,3,5,14.400,8,KOTA BEKASI,JAWA BARAT
+ORD_0000996,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 08:31,Online Payment,1,0,0,400 gr,0,8,80.500,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0000997,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Proses pembayaran sulit,Hemat Kargo,2025-04-19 08:48,SPayLater,1,0,0,30 gr,0,0,0,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0000998,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 08:54,SPayLater,1,0,0,1000 gr,1,15,21.705,16,KAB. LUMAJANG,JAWA TIMUR
+ORD_0000999,Celengan,Selesai,,Next Day-JNE YES,2025-04-19 09:58,Online Payment,1,0,0,500 gr,18,0,35.556,18,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001000,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-19 10:07,SPayLater,1,0,0,1200 gr,0,17,100.606,17,KAB. MALANG,JAWA TIMUR
+ORD_0001001,Botol / Gelas / Mug,Batal,Dibatalkan oleh Pembeli. Alasan: Penjual tidak responsif terhadap pertanyaan Pembeli,Same Day-SPX Sameday,2025-04-19 10:29,Online Payment,15,0,7.5,1050 gr,0,0,0,23,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0001002,Seal / Baut / Roof,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah pesanan,Hemat Kargo,2025-04-19 10:44,Saldo ShopeePay,2,0,0,8000 gr,0,0,0,59.4,KOTA SUKABUMI,JAWA BARAT
+ORD_0001003,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 10:45,Saldo ShopeePay,1,0,0,4000 gr,0,30.6,356.230,30.6,KOTA SUKABUMI,JAWA BARAT
+ORD_0001004,Lunch Box / Rantang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-19 10:55,COD (Bayar di Tempat),1,0,0,10500 gr,0,0,0,467.5,KAB. MINAHASA UTARA,SULAWESI UTARA
+ORD_0001004,Lunch Box / Rantang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-19 10:55,COD (Bayar di Tempat),1,0,0,10500 gr,0,0,0,467.5,KAB. MINAHASA UTARA,SULAWESI UTARA
+ORD_0001004,Lunch Box / Rantang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-19 10:55,COD (Bayar di Tempat),5,0,0,10500 gr,0,0,0,467.5,KAB. MINAHASA UTARA,SULAWESI UTARA
+ORD_0001005,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 12:39,COD (Bayar di Tempat),1,0,0,800 gr,400,30,26.272,30.4,KOTA GORONTALO,GORONTALO
+ORD_0001005,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 12:39,COD (Bayar di Tempat),1,0,0,800 gr,400,30,26.272,30.4,KOTA GORONTALO,GORONTALO
+ORD_0001006,Aksesoris Pintu,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-19 13:30,SeaBank Bayar Instan,1,0,0,100 gr,0,0,0,13,KAB. SERANG,BANTEN
+ORD_0001007,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-19 14:20,COD (Bayar di Tempat),1,0,0,100 gr,0,17,10.880,17,KAB. SLEMAN,DI YOGYAKARTA
+ORD_0001008,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 14:20,Saldo ShopeePay,1,0,0,500 gr,0,8,22.900,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001009,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 14:29,COD (Bayar di Tempat),1,0,0,500 gr,0,21,15.061,21,KOTA PEKANBARU,RIAU
+ORD_0001010,Pot Tanaman / Bunga,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-19 14:34,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,8,KAB. BEKASI,JAWA BARAT
+ORD_0001011,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 14:44,Saldo ShopeePay,3,0,0,1600 gr,0,14.4,148.900,14.4,KOTA DEPOK,JAWA BARAT
+ORD_0001011,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 14:44,Saldo ShopeePay,1,0,0,1600 gr,0,14.4,148.900,14.4,KOTA DEPOK,JAWA BARAT
+ORD_0001011,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 14:44,Saldo ShopeePay,1,0,0,1600 gr,0,14.4,148.900,14.4,KOTA DEPOK,JAWA BARAT
+ORD_0001012,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 15:55,COD (Bayar di Tempat),6,0,0,1200 gr,12.2,20,54.248,32.2,KAB. WAJO,SULAWESI SELATAN
+ORD_0001013,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 17:32,Saldo ShopeePay,1,0,0,600 gr,500,15,30.500,15.5,KAB. BANTUL,DI YOGYAKARTA
+ORD_0001013,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 17:32,Saldo ShopeePay,1,0,0,600 gr,500,15,30.500,15.5,KAB. BANTUL,DI YOGYAKARTA
+ORD_0001014,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 19:38,Saldo ShopeePay,1,0,0,3000 gr,6,20,42.300,26,KAB. KARAWANG,JAWA BARAT
+ORD_0001014,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 19:38,Saldo ShopeePay,1,0,0,3000 gr,6,20,42.300,26,KAB. KARAWANG,JAWA BARAT
+ORD_0001014,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 19:38,Saldo ShopeePay,1,0,0,3000 gr,6,20,42.300,26,KAB. KARAWANG,JAWA BARAT
+ORD_0001015,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Perlu mengubah alamat pengiriman,Hemat Kargo,2025-04-19 20:53,SPayLater,1,0,0,650 gr,0,0,0,14.5,KOTA SURAKARTA (SOLO),JAWA TENGAH
+ORD_0001016,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 20:54,COD (Bayar di Tempat),1,0,0,650 gr,0,14.5,27.000,14.5,KOTA SURAKARTA (SOLO),JAWA TENGAH
+ORD_0001017,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-19 20:56,Online Payment,1,0,0,6000 gr,40.701,20,165.211,60.701,KOTA BANDA ACEH,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001018,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-19 21:04,Online Payment,1,0,0,500 gr,0,14.5,19.000,14.5,KAB. SIDOARJO,JAWA TIMUR
+ORD_0001019,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-19 22:20,COD (Bayar di Tempat),2,0,0,400 gr,0,15.3,33.240,15.3,KAB. BUNGO,JAMBI
+ORD_0001020,Rak / Rak Serbaguna,Selesai,,SPX Hemat,2025-04-20 01:24,Saldo ShopeePay,1,0,0,2400 gr,0,15.3,56.820,15.3,KAB. TANGERANG,BANTEN
+ORD_0001021,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 03:45,COD (Bayar di Tempat),1,0,0,3300 gr,0,20.8,73.800,20.8,KAB. BEKASI,JAWA BARAT
+ORD_0001022,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 04:32,COD (Bayar di Tempat),1,0,0,100 gr,3,5,14.000,8,KAB. BEKASI,JAWA BARAT
+ORD_0001023,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-20 04:40,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,20,KAB. TANGERANG,BANTEN
+ORD_0001024,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 05:03,Online Payment,1,0,0,1000 gr,0,17,15.000,17,KAB. MALANG,JAWA TIMUR
+ORD_0001025,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-20 06:18,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,20,KAB. TANGERANG,BANTEN
+ORD_0001026,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-20 06:20,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,20,KAB. TANGERANG,BANTEN
+ORD_0001027,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-20 07:50,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,18,KOTA BANDUNG,JAWA BARAT
+ORD_0001028,Celengan,Selesai,,SPX Sameday,2025-04-20 09:10,Saldo ShopeePay,1,0,0,1350 gr,0,25.986,49.227,25.986,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001028,Plastik / Wadah Plastik,Selesai,,SPX Sameday,2025-04-20 09:10,Saldo ShopeePay,1,0,0,1350 gr,0,25.986,49.227,25.986,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001028,Other,Selesai,,SPX Sameday,2025-04-20 09:10,Saldo ShopeePay,1,0,0,1350 gr,0,25.986,49.227,25.986,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001028,Celengan,Selesai,,SPX Sameday,2025-04-20 09:10,Saldo ShopeePay,1,0,0,1350 gr,0,25.986,49.227,25.986,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001029,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 09:13,COD (Bayar di Tempat),10,0,0,10000 gr,37.9,40,480.900,77.9,KAB. BANDUNG,JAWA BARAT
+ORD_0001030,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 13:11,COD (Bayar di Tempat),1,0,0,200 gr,0,16,15.500,16,KAB. BONDOWOSO,JAWA TIMUR
+ORD_0001031,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 13:36,COD (Bayar di Tempat),1,0,0,500 gr,0,17,13.376,17,KAB. SUMEDANG,JAWA BARAT
+ORD_0001032,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 13:42,Saldo ShopeePay,1,0,0,5000 gr,80,25,158.900,105,KOTA PEKANBARU,RIAU
+ORD_0001033,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 13:48,COD (Bayar di Tempat),1,0,0,500 gr,0,11,18.576,11,KAB. KARAWANG,JAWA BARAT
+ORD_0001034,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 13:55,COD (Bayar di Tempat),1,0,0,500 gr,21.5,30,40.936,51.5,KAB. POSO,SULAWESI TENGAH
+ORD_0001035,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 14:00,Saldo ShopeePay,1,0,0,300 gr,500,15,12.800,15.5,KOTA SURABAYA,JAWA TIMUR
+ORD_0001036,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 16:41,Online Payment,2,0,0,200 gr,9.5,0,30.000,9.5,KOTA BOGOR,JAWA BARAT
+ORD_0001037,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 16:50,COD (Bayar di Tempat),1,0,0,1000 gr,0,13,47.280,13,KAB. LEBAK,BANTEN
+ORD_0001038,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 17:32,COD (Bayar di Tempat),1,0,0,3800 gr,12.5,30,138.713,42.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0001038,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 17:32,COD (Bayar di Tempat),1,0,0,3800 gr,12.5,30,138.713,42.5,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0001039,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 19:15,COD (Bayar di Tempat),2,0,0,1120 gr,0,14,45.928,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0001039,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 19:15,COD (Bayar di Tempat),2,0,0,1120 gr,0,14,45.928,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0001039,Piring,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 19:15,COD (Bayar di Tempat),2,0,0,1120 gr,0,14,45.928,14,KAB. BANDUNG BARAT,JAWA BARAT
+ORD_0001040,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 19:43,COD (Bayar di Tempat),1,0,0,100 gr,8,0,19.200,8,KOTA TANGERANG,BANTEN
+ORD_0001041,Celengan,Selesai,,Agen SPX Express,2025-04-20 19:56,COD (Bayar di Tempat),1,0,0,500 gr,0,26,18.576,26,KAB. BIREUEN,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001042,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 20:23,COD (Bayar di Tempat),3,0,0,1200 gr,4,40,98.760,44,KAB. TEBO,JAMBI
+ORD_0001042,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 20:23,COD (Bayar di Tempat),3,0,0,1200 gr,4,40,98.760,44,KAB. TEBO,JAMBI
+ORD_0001043,Rak / Rak Serbaguna,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Hemat Kargo-SPX Hemat,2025-04-20 21:43,COD (Bayar di Tempat),1,0,0,2600 gr,0,0,0,108.9,KAB. PASER,KALIMANTAN TIMUR
+ORD_0001044,Rak / Rak Serbaguna,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual tidak mengatur pengiriman tepat waktu,Hemat Kargo-SPX Hemat,2025-04-20 21:47,Online Payment,1,0,0,2600 gr,0,0,0,108.9,KAB. PASER,KALIMANTAN TIMUR
+ORD_0001045,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 21:54,SPayLater,1,0,0,1520 gr,8,0,47.258,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001045,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 21:54,SPayLater,6,0,0,1520 gr,8,0,47.258,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001046,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 21:56,COD (Bayar di Tempat),1,0,0,500 gr,0,8,19.200,8,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0001047,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 22:13,Online Payment,1,0,0,1000 gr,17.5,20,64.000,37.5,KAB. BENGKALIS,RIAU
+ORD_0001047,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 22:13,Online Payment,1,0,0,1000 gr,17.5,20,64.000,37.5,KAB. BENGKALIS,RIAU
+ORD_0001048,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-20 23:29,COD (Bayar di Tempat),1,0,0,1000 gr,0,17,18.160,17,KOTA SUKABUMI,JAWA BARAT
+ORD_0001049,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-20 23:52,COD (Bayar di Tempat),1,0,0,400 gr,13.2,20,27.208,33.2,KOTA BANJARBARU,KALIMANTAN SELATAN
+ORD_0001050,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-21 00:25,SPayLater,1,0,0,700 gr,0,0,0,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001050,Mangkok,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-21 00:25,SPayLater,1,0,0,700 gr,0,0,0,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001051,Rak / Rak Serbaguna,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,2025-04-21 05:33,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,32,KOTA TEGAL,JAWA TENGAH
+ORD_0001052,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 05:50,Online Payment,15,4,0,1800 gr,19.76,40,130.510,59.76,KAB. PINRANG,SULAWESI SELATAN
+ORD_0001053,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 07:32,COD (Bayar di Tempat),2,0,0,500 gr,0,8,22.840,8,KAB. BOGOR,JAWA BARAT
+ORD_0001054,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 07:36,COD (Bayar di Tempat),1,0,0,80 gr,0,8,5.420,8,KOTA DEPOK,JAWA BARAT
+ORD_0001055,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 08:47,Online Payment,1,0,0,4000 gr,0,34,339.450,34,KAB. KARAWANG,JAWA BARAT
+ORD_0001056,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 09:00,Saldo ShopeePay,1,0,0,400 gr,0,10,32.900,10,KOTA CILEGON,BANTEN
+ORD_0001056,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 09:00,Saldo ShopeePay,1,0,0,400 gr,0,10,32.900,10,KOTA CILEGON,BANTEN
+ORD_0001057,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 09:45,COD (Bayar di Tempat),1,0,0,80 gr,0,10,6.200,10,KAB. KARAWANG,JAWA BARAT
+ORD_0001058,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 10:44,COD (Bayar di Tempat),1,0,0,200 gr,0,8,15.000,8,KAB. BEKASI,JAWA BARAT
+ORD_0001059,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 11:20,COD (Bayar di Tempat),1,0,0,300 gr,0,15,11.400,15,KAB. CIANJUR,JAWA BARAT
+ORD_0001060,Plastik / Wadah Plastik,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 11:32,COD (Bayar di Tempat),1,0,0,200 gr,7,5,16.600,12,KAB. SUKABUMI,JAWA BARAT
+ORD_0001061,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 11:43,SeaBank Bayar Instan,1,0,0,140 gr,0,8,14.660,8,KOTA TANGERANG,BANTEN
+ORD_0001062,Sikat / Pembersih,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 11:48,COD (Bayar di Tempat),1,0,0,150 gr,500,15,15.040,15.5,KAB. TASIKMALAYA,JAWA BARAT
+ORD_0001062,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 11:48,COD (Bayar di Tempat),1,0,0,150 gr,500,15,15.040,15.5,KAB. TASIKMALAYA,JAWA BARAT
+ORD_0001063,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 12:30,COD (Bayar di Tempat),1,0,0,100 gr,0,17,10.360,17,KAB. KUDUS,JAWA TENGAH
+ORD_0001064,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 14:09,Saldo ShopeePay,1,0,0,80 gr,0,8,12.900,8,KAB. BEKASI,JAWA BARAT
+ORD_0001065,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 14:35,COD (Bayar di Tempat),5,0,0,1000 gr,0,10,79.000,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001066,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 14:40,Saldo ShopeePay,1,0,0,500 gr,0,8,18.800,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001067,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 15:06,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.576,8,KAB. BOGOR,JAWA BARAT
+ORD_0001068,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Hemat Kargo-SPX Hemat,2025-04-21 15:11,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,32.5,KAB. BIREUEN,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001069,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 15:13,COD (Bayar di Tempat),1,0,0,500 gr,11.5,20,30.640,31.5,KAB. PIDIE JAYA,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001070,Other,Selesai,,Kargo-J&T Cargo,2025-04-21 15:18,Online Payment,1,0,0,5000 gr,72,0,178.200,72,KOTA MAKASSAR,SULAWESI SELATAN
+ORD_0001071,Celengan,Selesai,,Same Day-SPX Sameday,2025-04-21 15:29,Online Payment,1,0,0,500 gr,5.5,11,21.520,16.5,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001072,Saringan / Strainer,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 16:48,SPayLater,1,0,0,600 gr,0,35,67.897,35,KOTA PEKANBARU,RIAU
+ORD_0001073,Lunch Box / Rantang,Selesai,,Kargo-J&T Cargo,2025-04-21 16:54,SPayLater,10,0,0,9000 gr,3,20,390.052,23,KAB. BOGOR,JAWA BARAT
+ORD_0001074,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 16:57,SPayLater,20,4,0,5000 gr,0,33.6,211.400,33.6,KAB. BOGOR,JAWA BARAT
+ORD_0001075,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 16:58,Online Payment,2,0,0,200 gr,0,10,20.000,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001076,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 18:15,COD (Bayar di Tempat),1,0,0,650 gr,0,19,27.000,19,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0001077,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 19:34,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,18.576,9.5,KAB. TANGERANG,BANTEN
+ORD_0001078,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 21:15,SeaBank Bayar Instan,1,0,0,650 gr,0,10,26.000,10,KAB. KARAWANG,JAWA BARAT
+ORD_0001079,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-21 21:50,COD (Bayar di Tempat),2,0,0,200 gr,17.2,30,37.608,47.2,KAB. PULANG PISAU,KALIMANTAN TENGAH
+ORD_0001080,Rak / Rak Serbaguna,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 21:53,COD (Bayar di Tempat),1,0,0,1700 gr,0,20,69.250,20,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001081,Botol / Gelas / Mug,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 22:21,COD (Bayar di Tempat),2,0,0,1000 gr,0,16.5,35.944,16.5,KAB. BANYUMAS,JAWA TENGAH
+ORD_0001081,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-21 22:21,COD (Bayar di Tempat),2,0,0,1000 gr,0,16.5,35.944,16.5,KAB. BANYUMAS,JAWA TENGAH
+ORD_0001082,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 02:20,Saldo ShopeePay,1,0,0,190 gr,0,10.5,18.355,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0001082,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 02:20,Saldo ShopeePay,1,0,0,190 gr,0,10.5,18.355,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0001082,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 02:20,Saldo ShopeePay,1,0,0,190 gr,0,10.5,18.355,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0001083,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 06:47,Saldo ShopeePay,1,0,0,110 gr,0,8.5,10.525,8.5,KOTA CIREBON,JAWA BARAT
+ORD_0001083,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 06:47,Saldo ShopeePay,1,0,0,110 gr,0,8.5,10.525,8.5,KOTA CIREBON,JAWA BARAT
+ORD_0001084,Rak / Rak Serbaguna,Selesai,,SPX Hemat,2025-04-22 09:43,COD (Bayar di Tempat),1,0,0,1700 gr,0,28.8,69.250,28.8,KAB. OGAN KOMERING ULU,SUMATERA SELATAN
+ORD_0001085,Seal / Baut / Roof,Selesai,,Kargo-J&T Cargo,2025-04-22 09:46,Saldo ShopeePay,1,0,0,12000 gr,0,48.1,1.317.900,48.1,KAB. BANYUMAS,JAWA TENGAH
+ORD_0001086,Mangkok,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 09:55,COD (Bayar di Tempat),5,0,0,1500 gr,0,40,281.000,40,KAB. SIDENRENG RAPPANG/RAPANG,SULAWESI SELATAN
+ORD_0001087,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 09:57,COD (Bayar di Tempat),1,0,0,100 gr,0,9.5,10.880,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0001088,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 11:33,Online Payment,2,0,0,400 gr,1,20,33.500,21,KOTA PEKANBARU,RIAU
+ORD_0001089,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 11:47,COD (Bayar di Tempat),1,0,0,500 gr,0,14.5,18.576,14.5,KAB. CIANJUR,JAWA BARAT
+ORD_0001090,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-22 12:01,Saldo ShopeePay,2,0,0,400 gr,0,10,31.900,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001091,Lunch Box / Rantang,Selesai,,Same Day-SPX Sameday,2025-04-22 13:03,Saldo ShopeePay,1,0,0,1200 gr,6.5,11,50.400,17.5,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001091,Lunch Box / Rantang,Selesai,,Same Day-SPX Sameday,2025-04-22 13:03,Saldo ShopeePay,1,0,0,1200 gr,6.5,11,50.400,17.5,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001092,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 13:32,Kartu Kredit/Debit,2,0,0,160 gr,8,0,17.414,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001093,Celengan,Selesai,,SPX Hemat,2025-04-22 13:46,COD (Bayar di Tempat),1,0,0,1000 gr,0,14.7,36.256,14.7,KAB. LEBONG,BENGKULU
+ORD_0001093,Celengan,Selesai,,SPX Hemat,2025-04-22 13:46,COD (Bayar di Tempat),1,0,0,1000 gr,0,14.7,36.256,14.7,KAB. LEBONG,BENGKULU
+ORD_0001094,Celengan,Selesai,,SPX Hemat,2025-04-22 13:47,COD (Bayar di Tempat),1,0,0,500 gr,0,14.7,24.920,14.7,KAB. LEBONG,BENGKULU
+ORD_0001095,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 15:02,COD (Bayar di Tempat),1,0,0,500 gr,0,16,19.200,16,KOTA BANJAR,JAWA BARAT
+ORD_0001096,Saringan / Strainer,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-22 15:04,Saldo ShopeePay,1,0,0,200 gr,0,0,0,38,KAB. DELI SERDANG,SUMATERA UTARA
+ORD_0001097,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya,Hemat Kargo,2025-04-22 15:22,SPayLater,2,0,0,12000 gr,0,0,0,414,KAB. LAMPUNG SELATAN,LAMPUNG
+ORD_0001098,Lunch Box / Rantang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-22 15:31,COD (Bayar di Tempat),1,0,0,1000 gr,0,0,0,21,KOTA PEKANBARU,RIAU
+ORD_0001099,Tempat Nasi,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 16:05,COD (Bayar di Tempat),1,0,0,1000 gr,0,14,21.800,14,KAB. BANDUNG,JAWA BARAT
+ORD_0001100,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-22 18:14,COD (Bayar di Tempat),2,0,0,410 gr,0,18.7,36.360,18.7,KOTA PEKANBARU,RIAU
+ORD_0001100,Perlengkapan Packing,Selesai,,SPX Hemat,2025-04-22 18:14,COD (Bayar di Tempat),1,0,0,410 gr,0,18.7,36.360,18.7,KOTA PEKANBARU,RIAU
+ORD_0001101,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 18:44,COD (Bayar di Tempat),1,0,0,500 gr,0,14,16.600,14,KAB. KARAWANG,JAWA BARAT
+ORD_0001102,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-22 20:24,COD (Bayar di Tempat),1,0,0,200 gr,0,16.7,17.120,16.7,KAB. DOMPU,NUSA TENGGARA BARAT (NTB)
+ORD_0001103,Teko / Jug,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-22 20:28,COD (Bayar di Tempat),1,0,0,2500 gr,0,0,0,20.8,KAB. TANGERANG,BANTEN
+ORD_0001104,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 20:48,COD (Bayar di Tempat),3,0,0,600 gr,0,16,47.800,16,KAB. KLATEN,JAWA TENGAH
+ORD_0001105,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 20:51,COD (Bayar di Tempat),3,0,0,600 gr,0,16,47.800,16,KAB. KLATEN,JAWA TENGAH
+ORD_0001106,Stempel / Alat Kantor,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 21:08,COD (Bayar di Tempat),1,0,0,50 gr,0,16.5,43.640,16.5,KAB. BREBES,JAWA TENGAH
+ORD_0001107,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-22 22:10,Online Payment,1,0,0,500 gr,0,9.5,19.000,9.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001108,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-22 22:36,SPayLater,1,0,0,200 gr,0,8,15.347,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001109,Lunch Box / Rantang,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-23 09:24,COD (Bayar di Tempat),2,0,0,500 gr,0,0,0,17,KAB. LUMAJANG,JAWA TIMUR
+ORD_0001110,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 09:41,Online Payment,1,0,0,500 gr,0,10,18.465,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001111,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-23 10:04,COD (Bayar di Tempat),5,0,0,1000 gr,0,0,0,10,KAB. BOGOR,JAWA BARAT
+ORD_0001112,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 10:26,COD (Bayar di Tempat),1,0,0,500 gr,0,17,18.680,17,KOTA MALANG,JAWA TIMUR
+ORD_0001113,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 10:37,COD (Bayar di Tempat),1,0,0,1010 gr,0,8,52.480,8,KAB. BEKASI,JAWA BARAT
+ORD_0001113,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 10:37,COD (Bayar di Tempat),1,0,0,1010 gr,0,8,52.480,8,KAB. BEKASI,JAWA BARAT
+ORD_0001114,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 10:47,COD (Bayar di Tempat),1,0,0,3000 gr,4,20,58.200,24,KOTA TANGERANG,BANTEN
+ORD_0001115,Celengan,Selesai,,SPX Standard,2025-04-23 12:09,Saldo ShopeePay,1,0,0,500 gr,0,6.7,18.900,6.7,KAB. BANDUNG,JAWA BARAT
+ORD_0001116,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 13:31,COD (Bayar di Tempat),1,0,0,110 gr,0,8,9.970,8,KAB. BOGOR,JAWA BARAT
+ORD_0001116,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 13:31,COD (Bayar di Tempat),1,0,0,110 gr,0,8,9.970,8,KAB. BOGOR,JAWA BARAT
+ORD_0001117,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-23 13:47,Online Payment,1,0,0,500 gr,0,0,0,8,KAB. BEKASI,JAWA BARAT
+ORD_0001118,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 14:31,COD (Bayar di Tempat),1,0,0,1300 gr,0,17,28.300,17,KAB. GRESIK,JAWA TIMUR
+ORD_0001118,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 14:31,COD (Bayar di Tempat),1,0,0,1300 gr,0,17,28.300,17,KAB. GRESIK,JAWA TIMUR
+ORD_0001118,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 14:31,COD (Bayar di Tempat),1,0,0,1300 gr,0,17,28.300,17,KAB. GRESIK,JAWA TIMUR
+ORD_0001119,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Penjual tidak responsif terhadap pertanyaan Pembeli,Hemat Kargo-SPX Hemat,2025-04-23 15:36,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,8,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001120,Lunch Box / Rantang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,2025-04-23 15:45,COD (Bayar di Tempat),1,0,0,1200 gr,0,0,0,31.2,KAB. GORONTALO,GORONTALO
+ORD_0001121,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-23 16:23,COD (Bayar di Tempat),1,0,0,100 gr,0,0,0,16,KAB. TEGAL,JAWA TENGAH
+ORD_0001122,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 16:49,COD (Bayar di Tempat),1,0,0,1000 gr,0,10.5,36.256,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0001122,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 16:49,COD (Bayar di Tempat),1,0,0,1000 gr,0,10.5,36.256,10.5,KAB. BANDUNG,JAWA BARAT
+ORD_0001123,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 17:16,COD (Bayar di Tempat),1,0,0,200 gr,0,10,17.120,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001124,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 17:32,COD (Bayar di Tempat),1,0,0,500 gr,0,10,22.840,10,KOTA SERANG,BANTEN
+ORD_0001125,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 17:54,COD (Bayar di Tempat),1,0,0,400 gr,0,16,12.960,16,KAB. PASURUAN,JAWA TIMUR
+ORD_0001126,Stempel / Alat Kantor,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 18:10,SeaBank Bayar Instan,1,0,0,50 gr,0,17,27.879,17,KOTA SURAKARTA (SOLO),JAWA TENGAH
+ORD_0001127,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-23 18:53,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001128,Nampan / Tray,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-23 18:59,SPayLater,1,0,0,300 gr,0,17,13.120,17,KAB. BONDOWOSO,JAWA TIMUR
+ORD_0001129,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 19:40,COD (Bayar di Tempat),3,0,0,600 gr,13.3,20,63.192,33.3,KAB. BULUKUMBA,SULAWESI SELATAN
+ORD_0001130,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 20:23,COD (Bayar di Tempat),6,0,0,1200 gr,12.2,20,54.248,32.2,KAB. WAJO,SULAWESI SELATAN
+ORD_0001131,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 20:51,COD (Bayar di Tempat),1,0,0,1200 gr,0,16,27.520,16,KAB. CIAMIS,JAWA BARAT
+ORD_0001132,Aksesoris Pintu,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-23 20:59,Online Payment,1,0,0,100 gr,0,0,0,16,KAB. BANYUMAS,JAWA TENGAH
+ORD_0001133,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-23 22:03,SeaBank Bayar Instan,1,0,0,350 gr,0,8,21.000,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001134,Other,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-24 06:44,Saldo ShopeePay,1,0,0,3000 gr,0,0,0,20.8,KOTA BOGOR,JAWA BARAT
+ORD_0001135,Mangkok Sambal / Saus,Selesai,,Same Day-SPX Sameday,2025-04-24 06:45,Online Payment,2,0,0,400 gr,5.5,11,34.000,16.5,KOTA TANGERANG,BANTEN
+ORD_0001136,Celengan,Selesai,,SPX Hemat,2025-04-24 07:15,COD (Bayar di Tempat),1,0,0,500 gr,0,19.9,19.096,19.9,KAB. KAMPAR,RIAU
+ORD_0001137,Other,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-24 07:22,Online Payment,1,0,0,7000 gr,2,20,102.000,22,KOTA TANGERANG,BANTEN
+ORD_0001138,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 09:07,COD (Bayar di Tempat),2,0,0,400 gr,0,33,27.000,33,KAB. BELITUNG,BANGKA BELITUNG
+ORD_0001139,Nampan / Tray,Selesai,,Same Day-SPX Sameday,2025-04-24 09:59,Online Payment,20,0,0,7000 gr,20.5,20,152.500,40.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001140,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 10:01,COD (Bayar di Tempat),1,0,0,200 gr,0,28,17.120,28,KOTA DENPASAR,BALI
+ORD_0001141,Nampan / Tray,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-24 10:30,SPayLater,10,0,0,1500 gr,0,19.8,92.336,19.8,KAB. KARAWANG,JAWA BARAT
+ORD_0001142,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 10:42,COD (Bayar di Tempat),1,0,0,400 gr,0,10,20.240,10,KAB. KARAWANG,JAWA BARAT
+ORD_0001143,Nampan / Tray,Selesai,,SPX Hemat,2025-04-24 10:58,Online Payment,2,0,0,3400 gr,6,20,26.500,26,KOTA BEKASI,JAWA BARAT
+ORD_0001144,Celengan,Selesai,,Reguler (Cashless)-JNE Reguler,2025-04-24 11:16,Online Payment,1,0,0,500 gr,0,9.5,24.528,9.5,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001145,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 12:00,Saldo ShopeePay,1,0,0,100 gr,0,10,4.840,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001146,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 12:08,Online Payment,2,0,0,1300 gr,0,10,44.500,10,KAB. BOGOR,JAWA BARAT
+ORD_0001147,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-24 13:02,Saldo ShopeePay,2,0,0,220 gr,5.4,0,28.950,5.4,KOTA CILEGON,BANTEN
+ORD_0001147,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-24 13:02,Saldo ShopeePay,2,0,0,220 gr,5.4,0,28.950,5.4,KOTA CILEGON,BANTEN
+ORD_0001148,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 13:25,SeaBank Bayar Instan,1,0,0,500 gr,0,17,14.520,17,KAB. SUKABUMI,JAWA BARAT
+ORD_0001149,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 15:41,COD (Bayar di Tempat),1,0,0,400 gr,0,17,9.360,17,KAB. PURWOREJO,JAWA TENGAH
+ORD_0001150,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 15:47,COD (Bayar di Tempat),1,0,0,200 gr,10,0,27.520,10,KAB. KARAWANG,JAWA BARAT
+ORD_0001151,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 16:43,COD (Bayar di Tempat),1,0,0,500 gr,0,8,14.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0001152,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 18:02,COD (Bayar di Tempat),1,0,0,1000 gr,6.5,25,47.176,31.5,KAB. PIDIE JAYA,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001152,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 18:02,COD (Bayar di Tempat),1,0,0,1000 gr,6.5,25,47.176,31.5,KAB. PIDIE JAYA,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001153,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,Hemat Kargo-SPX Hemat,2025-04-24 18:21,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,31.5,KAB. PIDIE JAYA,NANGGROE ACEH DARUSSALAM (NAD)
+ORD_0001154,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 19:50,COD (Bayar di Tempat),1,0,0,100 gr,0,8,10.360,8,KAB. BEKASI,JAWA BARAT
+ORD_0001155,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 20:14,COD (Bayar di Tempat),1,0,0,300 gr,0,17,19.500,17,KAB. TEMANGGUNG,JAWA TENGAH
+ORD_0001156,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 21:06,COD (Bayar di Tempat),2,0,0,1000 gr,0,10,33.800,10,KOTA BEKASI,JAWA BARAT
+ORD_0001157,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-24 21:28,COD (Bayar di Tempat),2,0,0,1000 gr,14.4,20,50.400,34.4,KAB. PESISIR BARAT,LAMPUNG
+ORD_0001158,Celengan,Selesai,,SPX Hemat,2025-04-24 21:46,COD (Bayar di Tempat),1,0,0,500 gr,0,19.8,22.840,19.8,KAB. ROKAN HILIR,RIAU
+ORD_0001159,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-24 23:57,COD (Bayar di Tempat),1,0,0,100 gr,0,9.5,10.360,9.5,KOTA BEKASI,JAWA BARAT
+ORD_0001160,Baskom / Mangkok Besar,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-25 00:54,COD (Bayar di Tempat),1,0,0,440 gr,0,0,0,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001160,Baskom / Mangkok Besar,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-25 00:54,COD (Bayar di Tempat),1,0,0,440 gr,0,0,0,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001161,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 05:32,COD (Bayar di Tempat),1,0,0,120 gr,0,13,13.480,13,KAB. SERANG,BANTEN
+ORD_0001162,Rak / Rak Serbaguna,Selesai,,SPX Hemat,2025-04-25 09:33,COD (Bayar di Tempat),1,0,0,1700 gr,0,26.2,61.840,26.2,KAB. TANGGAMUS,LAMPUNG
+ORD_0001163,Seal / Baut / Roof,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 10:12,COD (Bayar di Tempat),2,0,0,200 gr,0,17,37.400,17,KAB. BOYOLALI,JAWA TENGAH
+ORD_0001164,Seal / Baut / Roof,Selesai,,SPX Hemat,2025-04-25 11:16,Saldo ShopeePay,6,0,0,600 gr,0,6.5,95.500,6.5,KOTA BOGOR,JAWA BARAT
+ORD_0001165,Nampan / Tray,Selesai,,SPX Hemat,2025-04-25 11:34,SPayLater,1,0,0,1700 gr,0,13.4,10.090,13.4,KOTA BANDUNG,JAWA BARAT
+ORD_0001166,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 12:18,Online Payment,1,0,0,500 gr,0,8,19.197,8,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0001167,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 12:46,COD (Bayar di Tempat),20,0,0,5000 gr,10.4,40,261.600,50.4,KAB. SUKABUMI,JAWA BARAT
+ORD_0001168,Botol / Gelas / Mug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 13:08,Saldo ShopeePay,1,0,0,200 gr,0,8,7.825,8,KOTA DEPOK,JAWA BARAT
+ORD_0001169,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 13:58,COD (Bayar di Tempat),1,0,0,120 gr,16.3,30,28.800,46.3,KAB. MAMUJU,SULAWESI BARAT
+ORD_0001170,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 15:01,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001171,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 16:19,Online Payment,10,0,5,800 gr,0,13,41.222,13,KOTA BANDUNG,JAWA BARAT
+ORD_0001172,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 17:16,COD (Bayar di Tempat),1,0,0,400 gr,0,17,14.000,17,KAB. SUKABUMI,JAWA BARAT
+ORD_0001173,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 18:54,SPayLater,2,1,0,1000 gr,0,10,17.840,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001174,Pisau / Alat Potong,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-25 19:13,COD (Bayar di Tempat),1,0,0,300 gr,0,0,0,15,KAB. INDRAMAYU,JAWA BARAT
+ORD_0001175,Gantungan Baju / Hanger,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 20:01,COD (Bayar di Tempat),2,0,0,1000 gr,0,30,58.200,30,KAB. KUBU RAYA,KALIMANTAN BARAT
+ORD_0001176,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 20:02,COD (Bayar di Tempat),4,0,0,800 gr,0,37,59.240,37,KOTA PONTIANAK,KALIMANTAN BARAT
+ORD_0001177,Aksesoris Pintu,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-25 20:37,COD (Bayar di Tempat),3,0,0,300 gr,0,0,0,8,KAB. BOGOR,JAWA BARAT
+ORD_0001178,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 20:42,Saldo ShopeePay,3,0,0,300 gr,0,8,28.900,8,KAB. BOGOR,JAWA BARAT
+ORD_0001179,Toples / Sealware,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 21:03,COD (Bayar di Tempat),1,0,0,2130 gr,26.4,40,110.455,66.4,KOTA BANJARBARU,KALIMANTAN SELATAN
+ORD_0001179,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 21:03,COD (Bayar di Tempat),1,0,0,2130 gr,26.4,40,110.455,66.4,KOTA BANJARBARU,KALIMANTAN SELATAN
+ORD_0001179,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 21:03,COD (Bayar di Tempat),1,0,0,2130 gr,26.4,40,110.455,66.4,KOTA BANJARBARU,KALIMANTAN SELATAN
+ORD_0001179,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-25 21:03,COD (Bayar di Tempat),1,0,0,2130 gr,26.4,40,110.455,66.4,KOTA BANJARBARU,KALIMANTAN SELATAN
+ORD_0001180,Seal / Baut / Roof,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-25 21:07,Online Payment,3,0,0,300 gr,0,17,46.326,17,KAB. SEMARANG,JAWA TENGAH
+ORD_0001181,Mangkok Sambal / Saus,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-26 00:16,SPayLater,3,0,0,600 gr,0,0,0,36.5,KAB. INDRAGIRI HILIR,RIAU
+ORD_0001182,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 06:07,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.500,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001183,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 08:27,SeaBank Bayar Instan,4,0,0,320 gr,0,8,17.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0001184,Other,Selesai,,GrabExpress Instant (Versi Lama),2025-04-26 09:42,Kartu Kredit/Debit,1,0,0,7000 gr,0,18,81.000,18,KOTA TANGERANG,BANTEN
+ORD_0001185,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-26 10:55,COD (Bayar di Tempat),1,0,0,200 gr,0,15.1,16.600,15.1,KAB. TANJUNG JABUNG BARAT,JAMBI
+ORD_0001186,Mangkok Sambal / Saus,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Reguler (Cashless)-SPX Standard,2025-04-26 12:58,COD (Bayar di Tempat),1,0,0,200 gr,0,0,0,17,KAB. JOMBANG,JAWA TIMUR
+ORD_0001187,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 13:52,COD (Bayar di Tempat),2,0,0,800 gr,0,8,50.400,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001187,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 13:52,COD (Bayar di Tempat),1,0,0,800 gr,0,8,50.400,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001187,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 13:52,COD (Bayar di Tempat),1,0,0,800 gr,0,8,50.400,8,KOTA TANGERANG SELATAN,BANTEN
+ORD_0001188,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,SPX Hemat,2025-04-26 14:26,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,14.7,KAB. LAMPUNG SELATAN,LAMPUNG
+ORD_0001189,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-26 14:56,Online Payment,1,0,0,6000 gr,0,17,125.500,17,KAB. BEKASI,JAWA BARAT
+ORD_0001190,Lunch Box / Rantang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-26 15:40,SPayLater,9,0,0,2250 gr,0,18,120.685,18,KOTA DEPOK,JAWA BARAT
+ORD_0001191,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 16:54,COD (Bayar di Tempat),1,0,0,100 gr,0,8,10.880,8,KAB. TANGERANG,BANTEN
+ORD_0001192,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 17:01,COD (Bayar di Tempat),1,0,0,650 gr,0,8,18.680,8,KAB. BOGOR,JAWA BARAT
+ORD_0001192,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 17:01,COD (Bayar di Tempat),1,0,0,650 gr,0,8,18.680,8,KAB. BOGOR,JAWA BARAT
+ORD_0001193,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 17:26,COD (Bayar di Tempat),1,0,0,200 gr,1,15,18.160,16,KAB. LUMAJANG,JAWA TIMUR
+ORD_0001194,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 17:33,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,21.280,8,KAB. BOGOR,JAWA BARAT
+ORD_0001195,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-26 18:42,COD (Bayar di Tempat),1,0,0,500 gr,0,17,18.576,17,KAB. INDRAMAYU,JAWA BARAT
+ORD_0001196,Nampan / Tray,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-26 18:59,COD (Bayar di Tempat),2,0,0,700 gr,0,11,14.520,11,KAB. KARAWANG,JAWA BARAT
+ORD_0001197,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 19:53,COD (Bayar di Tempat),1,0,0,500 gr,0,8,18.900,8,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0001198,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 19:54,COD (Bayar di Tempat),2,0,0,400 gr,11.5,25,45.200,36.5,KAB. OGAN KOMERING ULU SELATAN,SUMATERA SELATAN
+ORD_0001199,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,SPX Hemat,2025-04-26 20:02,COD (Bayar di Tempat),1,0,0,200 gr,0,0,0,19.9,KAB. INDRAGIRI HULU,RIAU
+ORD_0001200,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 20:14,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.120,8,KOTA DEPOK,JAWA BARAT
+ORD_0001201,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 20:25,COD (Bayar di Tempat),2,0,0,1000 gr,14.5,20,51.232,34.5,KAB. MANDAILING NATAL,SUMATERA UTARA
+ORD_0001202,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-26 21:58,COD (Bayar di Tempat),2,0,0,400 gr,0,17,33.000,17,KAB. PASURUAN,JAWA TIMUR
+ORD_0001203,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-26 22:02,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,17,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0001204,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 23:00,Saldo ShopeePay,2,0,0,3200 gr,800,20,42.700,20.8,KAB. BEKASI,JAWA BARAT
+ORD_0001205,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-26 23:01,Saldo ShopeePay,2,0,0,3200 gr,800,20,42.700,20.8,KAB. BEKASI,JAWA BARAT
+ORD_0001206,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-27 06:43,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,13.480,9.5,KAB. BOGOR,JAWA BARAT
+ORD_0001207,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-27 06:52,COD (Bayar di Tempat),1,0,0,650 gr,0,16.5,22.840,16.5,KAB. BANYUMAS,JAWA TENGAH
+ORD_0001208,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 07:20,COD (Bayar di Tempat),1,0,0,500 gr,0,16,18.680,16,KAB. SAMPANG,JAWA TIMUR
+ORD_0001209,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 09:21,COD (Bayar di Tempat),1,0,0,200 gr,0,8,17.120,8,KOTA BEKASI,JAWA BARAT
+ORD_0001210,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-27 09:39,Saldo ShopeePay,2,0,0,200 gr,0,9.9,20.900,9.9,KOTA PALEMBANG,SUMATERA SELATAN
+ORD_0001211,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 09:45,Online Payment,1,0,0,100 gr,6,10,18.000,16,KAB. BOYOLALI,JAWA TENGAH
+ORD_0001212,Mangkok Sambal / Saus,Selesai,,Agen SPX Express,2025-04-27 11:24,COD (Bayar di Tempat),3,0,0,1200 gr,5,20,69.371,25,KOTA BANJARMASIN,KALIMANTAN SELATAN
+ORD_0001212,Botol / Gelas / Mug,Selesai,,Agen SPX Express,2025-04-27 11:24,COD (Bayar di Tempat),3,3,0,1200 gr,5,20,69.371,25,KOTA BANJARMASIN,KALIMANTAN SELATAN
+ORD_0001213,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-27 11:58,COD (Bayar di Tempat),2,0,0,400 gr,0,17,32.000,17,KAB. BONDOWOSO,JAWA TIMUR
+ORD_0001214,Piring,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 12:24,COD (Bayar di Tempat),5,0,0,600 gr,14.5,15,47.280,29.5,KOTA PONTIANAK,KALIMANTAN BARAT
+ORD_0001215,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-27 12:33,COD (Bayar di Tempat),1,0,0,500 gr,0,17,18.576,17,KOTA SEMARANG,JAWA TENGAH
+ORD_0001216,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 12:57,COD (Bayar di Tempat),1,0,0,500 gr,0,9,18.576,9,KAB. BANDUNG,JAWA BARAT
+ORD_0001217,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 15:27,COD (Bayar di Tempat),4,0,0,1600 gr,17,50,93.560,67,KAB. MUSI BANYUASIN,SUMATERA SELATAN
+ORD_0001217,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 15:27,COD (Bayar di Tempat),4,0,0,1600 gr,17,50,93.560,67,KAB. MUSI BANYUASIN,SUMATERA SELATAN
+ORD_0001218,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 15:57,COD (Bayar di Tempat),1,0,0,400 gr,0,8,14.000,8,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001219,Botol / Gelas / Mug,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Hemat Kargo-SPX Hemat,2025-04-27 17:56,COD (Bayar di Tempat),1,0,0,200 gr,0,0,0,8,KAB. BOGOR,JAWA BARAT
+ORD_0001220,Nampan / Tray,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Paket hilang di perjalanan. Kompensasi yang memenuhi syarat telah dikreditkan ke Saldo Penjual-mu.,SPX Hemat,2025-04-27 19:05,COD (Bayar di Tempat),1,0,0,2700 gr,0,0,0,18.3,KAB. KARAWANG,JAWA BARAT
+ORD_0001220,Bangku / Kursi Kecil,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Paket hilang di perjalanan. Kompensasi yang memenuhi syarat telah dikreditkan ke Saldo Penjual-mu.,SPX Hemat,2025-04-27 19:05,COD (Bayar di Tempat),1,0,0,2700 gr,0,0,0,18.3,KAB. KARAWANG,JAWA BARAT
+ORD_0001221,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Need to change delivery address,Reguler (Cashless)-SPX Standard,2025-04-27 19:12,SPayLater,1,0,0,1700 gr,0,0,0,18,KAB. TANGERANG,BANTEN
+ORD_0001222,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-27 20:02,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,28.8,KAB. BREBES,JAWA TENGAH
+ORD_0001223,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-27 20:40,Online Payment,3,0,0,600 gr,0,15,45.931,15,KAB. CIANJUR,JAWA BARAT
+ORD_0001224,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 21:14,Saldo ShopeePay,1,0,0,100 gr,0,8,10.900,8,KAB. BOGOR,JAWA BARAT
+ORD_0001225,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 21:19,COD (Bayar di Tempat),1,0,0,3110 gr,0,46,66.520,46,KOTA MEDAN,SUMATERA UTARA
+ORD_0001225,Perlengkapan Packing,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 21:19,COD (Bayar di Tempat),1,0,0,3110 gr,0,46,66.520,46,KOTA MEDAN,SUMATERA UTARA
+ORD_0001225,Baskom / Mangkok Besar,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 21:19,COD (Bayar di Tempat),1,0,0,3110 gr,0,46,66.520,46,KOTA MEDAN,SUMATERA UTARA
+ORD_0001226,Pisau / Alat Potong,Selesai,,Hemat Kargo-SPX Hemat,2025-04-27 22:26,COD (Bayar di Tempat),1,0,0,500 gr,3.5,30,69.160,33.5,KAB. SAMBAS,KALIMANTAN BARAT
+ORD_0001227,Rak / Rak Serbaguna,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-27 22:35,COD (Bayar di Tempat),1,0,0,1700 gr,0,0,0,32,KAB. TASIKMALAYA,JAWA BARAT
+ORD_0001228,Aksesoris ID Card,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 01:07,Online Payment,2,0,0,50 gr,0,8,12.000,8,KAB. TANGERANG,BANTEN
+ORD_0001229,Keranjang,Selesai,,SPX Hemat,2025-04-28 06:53,COD (Bayar di Tempat),2,0,0,2400 gr,0,19.5,35.191,19.5,KAB. BOGOR,JAWA BARAT
+ORD_0001229,Other,Selesai,,SPX Hemat,2025-04-28 06:53,COD (Bayar di Tempat),1,1,0,2400 gr,0,19.5,35.191,19.5,KAB. BOGOR,JAWA BARAT
+ORD_0001229,Pisau / Alat Potong,Selesai,,SPX Hemat,2025-04-28 06:53,COD (Bayar di Tempat),1,1,0,2400 gr,0,19.5,35.191,19.5,KAB. BOGOR,JAWA BARAT
+ORD_0001229,Aksesoris Pintu,Selesai,,SPX Hemat,2025-04-28 06:53,COD (Bayar di Tempat),2,0,0,2400 gr,0,19.5,35.191,19.5,KAB. BOGOR,JAWA BARAT
+ORD_0001230,Bangku / Kursi Kecil,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 07:01,COD (Bayar di Tempat),1,0,0,1000 gr,0,10,21.280,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001231,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 07:16,Online Payment,1,0,0,500 gr,0,8,25.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0001232,Rak / Rak Serbaguna,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 07:38,COD (Bayar di Tempat),1,0,0,1000 gr,15.5,20,64.440,35.5,KAB. LABUHAN BATU,SUMATERA UTARA
+ORD_0001233,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 08:19,COD (Bayar di Tempat),3,0,0,300 gr,0,17,30.640,17,KAB. NGAWI,JAWA TIMUR
+ORD_0001234,Celengan,Selesai,,SPX Hemat,2025-04-28 08:40,COD (Bayar di Tempat),1,0,0,500 gr,0,12.9,18.680,12.9,KAB. INDRAGIRI HILIR,RIAU
+ORD_0001235,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 09:37,COD (Bayar di Tempat),2,0,0,440 gr,0,17,45.720,17,KAB. CIAMIS,JAWA BARAT
+ORD_0001235,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 09:37,COD (Bayar di Tempat),2,0,0,440 gr,0,17,45.720,17,KAB. CIAMIS,JAWA BARAT
+ORD_0001235,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 09:37,COD (Bayar di Tempat),2,0,0,440 gr,0,17,45.720,17,KAB. CIAMIS,JAWA BARAT
+ORD_0001235,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 09:37,COD (Bayar di Tempat),2,0,0,440 gr,0,17,45.720,17,KAB. CIAMIS,JAWA BARAT
+ORD_0001236,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 09:43,COD (Bayar di Tempat),1,0,0,700 gr,0,17,27.520,17,KAB. CILACAP,JAWA TENGAH
+ORD_0001237,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 09:43,COD (Bayar di Tempat),1,0,0,80 gr,0,8,6.500,8,KAB. TANGERANG,BANTEN
+ORD_0001238,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 10:37,SPayLater,5,0,0,500 gr,0,8,88.500,8,KOTA SUKABUMI,JAWA BARAT
+ORD_0001239,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 10:42,COD (Bayar di Tempat),1,0,0,100 gr,0,8,10.360,8,KAB. BOGOR,JAWA BARAT
+ORD_0001240,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 10:50,Online Payment,1,0,0,800 gr,0,8,49.500,8,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001241,Nampan / Tray,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-28 11:14,Online Payment,3,0,0,600 gr,0,0,0,14.5,KAB. BANJARNEGARA,JAWA TENGAH
+ORD_0001242,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Hemat Kargo-SPX Hemat,2025-04-28 11:41,COD (Bayar di Tempat),1,0,0,3000 gr,0,0,0,14.4,KOTA TANGERANG,BANTEN
+ORD_0001243,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 11:45,COD (Bayar di Tempat),1,0,0,500 gr,0,13.5,23.360,13.5,KAB. CIANJUR,JAWA BARAT
+ORD_0001244,Nampan / Tray,Selesai,,Kargo-J&T Cargo,2025-04-28 11:48,Online Payment,1,0,0,5000 gr,20,0,122.100,20,KAB. KUNINGAN,JAWA BARAT
+ORD_0001245,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 12:06,COD (Bayar di Tempat),1,0,0,400 gr,0,8,14.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0001246,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 12:35,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.900,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001247,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 12:47,Saldo ShopeePay,2,0,0,400 gr,0,10,11.900,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001248,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 13:21,COD (Bayar di Tempat),1,0,0,200 gr,0,10,16.600,10,KOTA JAKARTA UTARA,DKI JAKARTA
+ORD_0001249,Mangkok Sambal / Saus,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Penjual gagal mengirimkan pesanan tepat waktu,Reguler (Cashless)-SPX Standard,2025-04-28 13:36,Online Payment,15,0,16.5,1200 gr,0,0,0,17,KOTA SURABAYA,JAWA TIMUR
+ORD_0001250,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 13:52,COD (Bayar di Tempat),1,0,0,140 gr,0,8,19.200,8,KOTA BOGOR,JAWA BARAT
+ORD_0001250,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 13:52,COD (Bayar di Tempat),1,0,0,140 gr,0,8,19.200,8,KOTA BOGOR,JAWA BARAT
+ORD_0001250,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 13:52,COD (Bayar di Tempat),1,0,0,140 gr,0,8,19.200,8,KOTA BOGOR,JAWA BARAT
+ORD_0001251,Mangkok Sambal / Saus,Selesai,,SPX Hemat,2025-04-28 14:55,COD (Bayar di Tempat),2,0,0,400 gr,0,20,32.000,20,KAB. BENGKALIS,RIAU
+ORD_0001252,Other,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 15:05,COD (Bayar di Tempat),1,0,0,650 gr,0,14.5,27.000,14.5,KAB. SUBANG,JAWA BARAT
+ORD_0001253,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 16:52,Saldo ShopeePay,1,0,0,500 gr,0,8,15.420,8,KOTA BEKASI,JAWA BARAT
+ORD_0001254,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 17:50,COD (Bayar di Tempat),2,0,0,1000 gr,1,20,37.192,21,KOTA PEKANBARU,RIAU
+ORD_0001255,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 18:34,COD (Bayar di Tempat),2,0,0,220 gr,1,15,27.000,16,KAB. SAMPANG,JAWA TIMUR
+ORD_0001255,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 18:34,COD (Bayar di Tempat),2,0,0,220 gr,1,15,27.000,16,KAB. SAMPANG,JAWA TIMUR
+ORD_0001256,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 18:38,COD (Bayar di Tempat),1,0,0,1000 gr,0,8,16.500,8,KAB. TANGERANG,BANTEN
+ORD_0001257,Aksesoris Pintu,Selesai,,SPX Standard,2025-04-28 19:34,Kartu Kredit/Debit,1,0,0,100 gr,6.5,0,15.534,6.5,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001258,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 20:00,COD (Bayar di Tempat),1,0,0,500 gr,0,13,18.576,13,KAB. SERANG,BANTEN
+ORD_0001259,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 20:01,SPayLater,1,0,0,1500 gr,0,20,50.737,20,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001259,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 20:01,SPayLater,1,0,0,1500 gr,0,20,50.737,20,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001259,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-28 20:01,SPayLater,1,0,0,1500 gr,0,20,50.737,20,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001260,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 20:08,COD (Bayar di Tempat),1,0,0,500 gr,0,14.5,15.456,14.5,KOTA SEMARANG,JAWA TENGAH
+ORD_0001261,Baskom / Mangkok Besar,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Hemat Kargo,2025-04-28 20:30,SPayLater,4,0,0,3000 gr,0,0,0,27,KAB. CIREBON,JAWA BARAT
+ORD_0001262,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-28 20:44,COD (Bayar di Tempat),1,0,0,500 gr,0,13,14.000,13,KAB. SERANG,BANTEN
+ORD_0001263,Celengan,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pengiriman gagal,SPX Hemat,2025-04-28 21:19,COD (Bayar di Tempat),3,0,0,1500 gr,0,0,0,29,KOTA LUBUK LINGGAU,SUMATERA SELATAN
+ORD_0001264,Lunch Box / Rantang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 07:16,COD (Bayar di Tempat),1,0,0,250 gr,1,15,12.960,16,KAB. BOYOLALI,JAWA TENGAH
+ORD_0001265,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-29 07:42,COD (Bayar di Tempat),1,0,0,350 gr,0,0,0,32.5,KAB. SIDENRENG RAPPANG/RAPANG,SULAWESI SELATAN
+ORD_0001266,Keranjang,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,SPX Hemat,2025-04-29 08:12,Online Payment,3,0,0,900 gr,0,0,0,14.8,KAB. LAMPUNG TIMUR,LAMPUNG
+ORD_0001267,Sapu / Pembersih Lantai,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 08:43,Online Payment,1,0,0,2000 gr,0,14.4,27.000,14.4,KAB. BEKASI,JAWA BARAT
+ORD_0001268,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 08:45,Saldo ShopeePay,1,0,0,100 gr,0,9.5,10.900,9.5,KOTA DEPOK,JAWA BARAT
+ORD_0001269,Other,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 09:00,SPayLater,1,0,0,650 gr,0,10,32.310,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001269,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 09:00,SPayLater,1,0,0,650 gr,0,10,32.310,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001269,Keranjang,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 09:00,SPayLater,1,0,0,650 gr,0,10,32.310,10,KOTA JAKARTA TIMUR,DKI JAKARTA
+ORD_0001270,Seal / Baut / Roof,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 09:28,Online Payment,2,0,0,200 gr,0,8,36.000,8,KAB. BOGOR,JAWA BARAT
+ORD_0001271,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 09:45,COD (Bayar di Tempat),1,0,0,1000 gr,0,10,40.416,10,KOTA BEKASI,JAWA BARAT
+ORD_0001271,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 09:45,COD (Bayar di Tempat),1,0,0,1000 gr,0,10,40.416,10,KOTA BEKASI,JAWA BARAT
+ORD_0001272,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 12:20,COD (Bayar di Tempat),1,0,0,800 gr,0,8,22.840,8,KAB. BEKASI,JAWA BARAT
+ORD_0001272,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 12:20,COD (Bayar di Tempat),1,0,0,800 gr,0,8,22.840,8,KAB. BEKASI,JAWA BARAT
+ORD_0001273,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 12:37,Cicilan Kartu Kredit,4,0,0,1320 gr,10,0,25.135,10,KAB. TANGERANG,BANTEN
+ORD_0001273,Baskom / Mangkok Besar,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 12:37,Cicilan Kartu Kredit,2,2,0,1320 gr,10,0,25.135,10,KAB. TANGERANG,BANTEN
+ORD_0001274,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 12:43,COD (Bayar di Tempat),1,0,0,300 gr,500,15,12.336,15.5,KOTA SURABAYA,JAWA TIMUR
+ORD_0001275,Botol / Gelas / Mug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 13:03,COD (Bayar di Tempat),8,0,0,3100 gr,10.3,30,146.808,40.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0001275,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 13:03,COD (Bayar di Tempat),3,0,0,3100 gr,10.3,30,146.808,40.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0001275,Peralatan Makan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 13:03,COD (Bayar di Tempat),2,0,0,3100 gr,10.3,30,146.808,40.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0001275,Toples / Sealware,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 13:03,COD (Bayar di Tempat),2,0,0,3100 gr,10.3,30,146.808,40.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0001275,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 13:03,COD (Bayar di Tempat),4,0,0,3100 gr,10.3,30,146.808,40.3,KOTA SURABAYA,JAWA TIMUR
+ORD_0001276,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 14:31,COD (Bayar di Tempat),6,0,0,1200 gr,12.2,20,54.248,32.2,KAB. WAJO,SULAWESI SELATAN
+ORD_0001277,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 14:50,COD (Bayar di Tempat),1,0,0,500 gr,11.5,20,31.160,31.5,KOTA SINGKAWANG,KALIMANTAN BARAT
+ORD_0001278,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-29 14:57,COD (Bayar di Tempat),1,0,0,500 gr,0,0,0,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001279,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 15:02,COD (Bayar di Tempat),2,0,0,1000 gr,0,10,36.152,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001280,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 15:15,COD (Bayar di Tempat),1,0,0,500 gr,18.5,15,37.816,33.5,KAB. MUSI BANYUASIN,SUMATERA SELATAN
+ORD_0001281,Pengolah Bumbu / Sayur,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 15:24,COD (Bayar di Tempat),1,0,0,600 gr,9.3,25,52.272,34.3,KAB. OGAN ILIR,SUMATERA SELATAN
+ORD_0001282,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 15:38,COD (Bayar di Tempat),3,0,0,600 gr,0,8,47.800,8,KAB. BOGOR,JAWA BARAT
+ORD_0001283,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 15:41,COD (Bayar di Tempat),1,0,0,110 gr,0,11.5,13.480,11.5,KAB. PURWAKARTA,JAWA BARAT
+ORD_0001283,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 15:41,COD (Bayar di Tempat),1,0,0,110 gr,0,11.5,13.480,11.5,KAB. PURWAKARTA,JAWA BARAT
+ORD_0001284,Bangku / Kursi Kecil,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 16:33,COD (Bayar di Tempat),2,0,0,2000 gr,12,20,53.000,32,KAB. GROBOGAN,JAWA TENGAH
+ORD_0001285,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 18:15,COD (Bayar di Tempat),1,0,0,500 gr,0,10,18.576,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001286,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 18:16,Online Payment,2,0,0,1000 gr,0,8,36.300,8,KAB. BEKASI,JAWA BARAT
+ORD_0001287,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 18:56,COD (Bayar di Tempat),1,0,0,500 gr,0,8,15.800,8,KAB. BOGOR,JAWA BARAT
+ORD_0001288,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 20:05,COD (Bayar di Tempat),1,0,0,500 gr,0,8,15.456,8,KOTA DEPOK,JAWA BARAT
+ORD_0001289,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 20:18,COD (Bayar di Tempat),1,0,0,500 gr,0,9.5,14.456,9.5,KAB. TANGERANG,BANTEN
+ORD_0001290,Mangkok Sambal / Saus,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 21:30,COD (Bayar di Tempat),6,0,0,1200 gr,0,33.5,97.720,33.5,KAB. MUARO JAMBI,JAMBI
+ORD_0001291,Celengan,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Reguler (Cashless)-SPX Standard,2025-04-29 21:31,COD (Bayar di Tempat),2,0,0,1000 gr,0,0,0,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001292,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-29 21:41,SPayLater,1,0,0,500 gr,0,10,18.069,10,KOTA JAKARTA SELATAN,DKI JAKARTA
+ORD_0001293,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-29 21:47,COD (Bayar di Tempat),6,0,0,1200 gr,12.2,20,54.248,32.2,KAB. WAJO,SULAWESI SELATAN
+ORD_0001294,Nampan / Tray,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Reguler (Cashless),2025-04-30 04:51,Online Payment,3,0,0,1150 gr,0,0,0,10,KOTA DEPOK,JAWA BARAT
+ORD_0001294,Perlengkapan Packing,Batal,Dibatalkan secara otomatis oleh sistem. Alasan: Pesanan belum dibayar,Reguler (Cashless),2025-04-30 04:51,Online Payment,1,0,0,1150 gr,0,0,0,10,KOTA DEPOK,JAWA BARAT
+ORD_0001295,Seal / Baut / Roof,Selesai,,Kargo-J&T Cargo,2025-04-30 07:21,Online Payment,1,0,0,12000 gr,0,48.1,1.290.500,48.1,KAB. GRESIK,JAWA TIMUR
+ORD_0001296,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 07:25,COD (Bayar di Tempat),2,0,0,1000 gr,0,14,36.152,14,KAB. KARAWANG,JAWA BARAT
+ORD_0001297,Botol / Gelas / Mug,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 08:44,COD (Bayar di Tempat),3,0,0,300 gr,18.5,15,35.216,33.5,KAB. MUSI BANYUASIN,SUMATERA SELATAN
+ORD_0001298,Pisau / Alat Potong,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 08:46,COD (Bayar di Tempat),1,0,0,200 gr,0,14.5,18.056,14.5,KAB. CIANJUR,JAWA BARAT
+ORD_0001299,Keranjang,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Hemat Kargo-SPX Hemat,2025-04-30 08:48,Saldo ShopeePay,1,0,0,1600 gr,0,0,0,14.4,KOTA BOGOR,JAWA BARAT
+ORD_0001300,Nampan / Tray,Batal,Dibatalkan oleh Pembeli. Alasan: Lainnya/ berubah pikiran,Kargo-J&T Cargo,2025-04-30 09:03,SPayLater,12,0,0,3600 gr,0,0,0,24,KOTA BANDAR LAMPUNG,LAMPUNG
+ORD_0001301,Seal / Baut / Roof,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 09:20,COD (Bayar di Tempat),7,0,0,700 gr,0,17,125.852,17,KAB. CIAMIS,JAWA BARAT
+ORD_0001302,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 09:28,COD (Bayar di Tempat),1,0,0,500 gr,10,0,28.900,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001303,Celengan,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-30 09:47,SeaBank Bayar Instan,1,0,0,900 gr,9,11,37.000,20,KOTA TANGERANG,BANTEN
+ORD_0001303,Mangkok,Selesai,,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-30 09:47,SeaBank Bayar Instan,2,0,0,900 gr,9,11,37.000,20,KOTA TANGERANG,BANTEN
+ORD_0001304,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 12:54,Online Payment,2,0,0,160 gr,2,15,15.500,17,KAB. KARANGANYAR,JAWA TENGAH
+ORD_0001305,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 13:05,Saldo ShopeePay,1,0,0,500 gr,0,10,18.900,10,KOTA JAKARTA PUSAT,DKI JAKARTA
+ORD_0001306,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 14:31,COD (Bayar di Tempat),1,0,0,200 gr,0,13,5.200,13,KAB. LEBAK,BANTEN
+ORD_0001307,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 15:32,COD (Bayar di Tempat),1,0,0,100 gr,0,10,10.880,10,KOTA BANDUNG,JAWA BARAT
+ORD_0001308,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 16:25,SPayLater,2,0,0,1000 gr,0,40,30.088,40,KOTA PALANGKA RAYA,KALIMANTAN TENGAH
+ORD_0001309,Celengan,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 16:26,SPayLater,2,0,0,1000 gr,0,40,35.138,40,KOTA PALANGKA RAYA,KALIMANTAN TENGAH
+ORD_0001310,Nampan / Tray,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 16:26,COD (Bayar di Tempat),1,0,0,400 gr,0,13,25.960,13,KAB. LEBAK,BANTEN
+ORD_0001310,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 16:26,COD (Bayar di Tempat),1,0,0,400 gr,0,13,25.960,13,KAB. LEBAK,BANTEN
+ORD_0001310,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 16:26,COD (Bayar di Tempat),1,0,0,400 gr,0,13,25.960,13,KAB. LEBAK,BANTEN
+ORD_0001311,Gayung,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 17:02,SPayLater,1,0,0,400 gr,0,14,25.028,14,KAB. SUBANG,JAWA BARAT
+ORD_0001311,Aksesoris Pintu,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 17:02,SPayLater,1,0,0,400 gr,0,14,25.028,14,KAB. SUBANG,JAWA BARAT
+ORD_0001312,Other,Batal,Dibatalkan oleh Pembeli. Alasan: Ubah Pesanan yang Ada,Instant (Versi Lama)-SPX Instant (Versi Lama),2025-04-30 17:15,Saldo ShopeePay,1,0,0,3800 gr,0,0,0,34,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001313,Mangkok Sambal / Saus,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 20:51,COD (Bayar di Tempat),12,0,12,960 gr,0,40,178.466,40,KAB. SIDENRENG RAPPANG/RAPANG,SULAWESI SELATAN
+ORD_0001314,Celengan,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 22:00,COD (Bayar di Tempat),1,0,0,500 gr,0,7.5,18.576,7.5,KOTA SUKABUMI,JAWA BARAT
+ORD_0001315,Aksesoris Pintu,Selesai,,Reguler (Cashless)-SPX Standard,2025-04-30 22:49,COD (Bayar di Tempat),2,0,0,200 gr,0,10,20.760,10,KOTA JAKARTA BARAT,DKI JAKARTA
+ORD_0001316,Keranjang,Selesai,,Hemat Kargo-SPX Hemat,2025-04-30 23:09,COD (Bayar di Tempat),1,0,0,400 gr,0,8,13.480,8,KOTA TANGERANG,BANTEN
